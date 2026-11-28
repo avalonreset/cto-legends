@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "version": "1.0.83",
-  "router_version": "0.2.26",
+  "version": "1.0.84",
+  "router_version": "0.2.27",
   "modules": {
     "legends-empire": {
       "version": "0.4.3",
@@ -539,7 +539,7 @@
       "artifact_url": "https://github.com/avalonreset/legends-astro/releases/download/v0.4.0/legends-astro-0.4.0-bundle.tar.gz"
     },
     "legends-gohighlevel": {
-      "purpose": "GoHighLevel CRM, Workflows v3, Voice/Conversation AI, Custom Objects, and 5-layer agency backend governance CLI with preview-first mutations, API readback, and a source-cited knowledge vault.",
+      "purpose": "GoHighLevel CRM, Workflows v3, Voice/Conversation AI, Custom Objects, pure-API blank sub-account and Account/Admin user provisioning, rebilling hold exclusion guards, and 5-layer agency backend governance CLI with preview-first mutations, API readback, and a source-cited knowledge vault.",
       "recipe": {
         "requires_python": [
           3,
@@ -566,7 +566,8 @@
               "wiki/index.md",
               "references/sources.md",
               "docs/AGENT-RECIPE.md",
-              "knowledge/gohighlevel/pack.json"
+              "knowledge/gohighlevel/pack.json",
+              "routes.json"
             ]
           }
         ],
@@ -580,17 +581,18 @@
         },
         "source": "release-tgz"
       },
-      "commit": "2506933c2b85a44693ab86067a48ebc5b24cbf2e",
-      "sha256": "a87ed6020727a2e1f4f3c97845c3f866acfdaed2be291c83f895264d97241797",
+      "commit": "0bea059905f37e2a56f40701d97d1cf8331b1077",
+      "sha256": "2bfc34f4c87b69d124d4150a7416af8bb6bf5a18c6f6d08922700101d8e80c70",
       "license": "MIT",
-      "version": "0.3.7",
+      "version": "0.3.8",
       "discovery": {
         "instructions": [
           "README.md",
           "docs/AGENT-RECIPE.md",
-          "wiki/index.md"
+          "wiki/index.md",
+          "routes.json"
         ],
-        "setup": "Python 3.11+. Offline doctor and governance audits (rebilling-audit, scope-audit, smtp-audit, dashboard-audit) need no credentials. Live 5-layer agency audits, Snapshots V2, 1-command batch cloning, PIT creation, workflow step X-ray/rebrand, bulk workflow status, and remediation (live-audit, agency-locations, location-create, location-batch-clone, location-rebrand, location-unnerf, location-full-unnerf, location-clone-audit, snapshots-list, snapshot-inspect, snapshot-create, snapshot-refresh, snapshot-push, snapshot-share-link, agency-workflows, agency-workflow-xray, workflow-steps-rebrand, workflow-bulk-status, agency-users, user-inspect, user-unnerf, user-sync-locations, dashboard-permissions, unlock-dashboards, smtp-status, smtp-unlock, rebilling-status, rebilling-sync, pit-list, pit-create, pit-delete, email-domains) use GHL_TOKEN_ID or remote worker_ssh via ~/.config/legends-gohighlevel/agency.json. Live sub-account CRM, Workflows v3, Voice/Conversation AI, Email Builder templates, Trigger Links, Atomic Rebranding, Multi-Profile Management, Commerce/Payments, and Custom Objects operations require GHL_PIT (or GHL_ACCESS_TOKEN) and GHL_LOCATION_ID, or named profiles in ~/.config/legends-gohighlevel/config.json.",
+        "setup": "Python 3.11+. Offline doctor and governance audits (rebilling-audit, scope-audit, smtp-audit, dashboard-audit) need no credentials. Live 5-layer agency audits, pure-API blank sub-account and Account/Admin user provisioning, Snapshots V2, 1-command batch cloning, PIT creation, workflow step X-ray/rebrand, bulk workflow status, and rebilling hold safety controls (live-audit, agency-locations, location-create, location-provision, location-batch-clone, location-rebrand, location-unnerf, location-full-unnerf, location-clone-audit, snapshots-list, snapshot-inspect, snapshot-create, snapshot-refresh, snapshot-push, snapshot-share-link, agency-workflows, agency-workflow-xray, workflow-steps-rebrand, workflow-bulk-status, agency-users, user-inspect, user-create, user-unnerf, user-sync-locations, dashboard-permissions, unlock-dashboards, smtp-status, smtp-unlock, rebilling-status, rebilling-sync, saas-hold-release, pit-list, pit-create, pit-delete, email-domains) use GHL_TOKEN_ID or remote worker_ssh via ~/.config/legends-gohighlevel/agency.json (which also supports excluded_rebilling_location_ids). Live sub-account CRM, Workflows v3, Voice/Conversation AI, Email Builder templates, Trigger Links, Atomic Rebranding, Multi-Profile Management, Commerce/Payments, and Custom Objects operations require GHL_PIT (or GHL_ACCESS_TOKEN) and GHL_LOCATION_ID, or named profiles in ~/.config/legends-gohighlevel/config.json.",
         "not_for": "Ambient HighLevel/LeadConnector MCP servers, unconfirmed bulk CRM mutations, or storing tokens on command-line arguments.",
         "signals": [
           "gohighlevel",
@@ -619,15 +621,15 @@
           "gohighlevel private integration"
         ],
         "examples": [
+          "Provision a blank GoHighLevel sub-account with an Account/Admin user, full 5-layer un-nerf, optional Stripe rebilling hold, and Private Integration Token in one command",
+          "Create a full-permission Account/Admin GoHighLevel user via pure API with readback verification and configurable plus-alias fallback",
+          "Release a Stripe SaaS rebilling hold on a GoHighLevel sub-account or exclude protected client locations from agency rebilling sweeps",
           "Run a live 5-layer permission, dashboard RBAC, SMTP, and rebilling audit across my GoHighLevel agency",
           "Batch-clone 4 GoHighLevel sub-accounts from a master snapshot, draft all workflows, un-nerf all 5 governance layers, and mint Private Integration Tokens",
           "X-ray internal GoHighLevel workflow steps for hardcoded sender emails, Meta Pixel IDs, and brand leaks, then rebrand all custom values and workflow steps",
           "Audit my GoHighLevel sub-account health, business profile, pipelines, and published workflows",
-          "Un-nerf location feature flags, user V2 scopes, Default Dashboards, and 1.05x rebilling across all HighLevel sub-accounts",
-          "Inspect a HighLevel user's V1 permissions, V2 scopes, Only Assigned Data flags, and +hubpro alias locations",
-          "Inspect my GoHighLevel pipelines, calendars, Workflows v3 definitions, Voice AI agents, and Custom Objects",
-          "Preview and update a GoHighLevel contact, tag, opportunity, custom value, or workflow status with readback verification",
-          "Audit HighLevel sub-account rebilling markups across all 14 metered SaaS Billing v2 products"
+          "Inspect a HighLevel user's V1 permissions, V2 scopes, Only Assigned Data flags, and plus-alias locations",
+          "Preview and update a GoHighLevel contact, tag, opportunity, custom value, or workflow status with readback verification"
         ]
       },
       "repo": "avalonreset/legends-gohighlevel",
@@ -643,10 +645,10 @@
         "leadconnector",
         "automation"
       ],
-      "scope": "Portable Python 3.11+ CLI for HighLevel API v2 and Workflows v3 sub-account inspection and preview-first CRM mutations (contacts, tags, notes, opportunities, custom values, workflows, Voice AI, Conversation AI, Custom Objects, Funnels), live internal backend 5-layer agency governance (location flags, user V1/V2 scopes, Default Dashboard RBAC, Custom SMTP locks, 4-store + 14-product 1.05x rebilling sync), and an attachable legends-empire knowledge pack.",
+      "scope": "Portable Python 3.11+ CLI for HighLevel API v2 and Workflows v3 sub-account inspection and preview-first CRM mutations (contacts, tags, notes, opportunities, custom values, workflows, Voice AI, Conversation AI, Custom Objects, Funnels), pure-API blank sub-account and Account/Admin user provisioning (location-provision, user-create), live internal backend 5-layer agency governance (location flags, user V1/V2 scopes, Default Dashboard RBAC, Custom SMTP locks, 4-store + 14-product 1.05x rebilling sync, rebilling hold exclusion guards, and saas-hold-release), machine-readable routes.json catalog, and an attachable legends-empire knowledge pack.",
       "dependencies": {},
       "readiness": "doctor",
-      "artifact_url": "https://github.com/avalonreset/legends-gohighlevel/releases/download/v0.3.7/legends-gohighlevel-0.3.7-bundle.tar.gz"
+      "artifact_url": "https://github.com/avalonreset/legends-gohighlevel/releases/download/v0.3.8/legends-gohighlevel-0.3.8-bundle.tar.gz"
     },
     "legends-stripe": {
       "purpose": "Stripe payment infrastructure governance, .env price-ID auditing, product catalog lint, declarative test/live price ladder sync, B2B Hosted Invoicing (send_invoice) and receivables radar, cent-exact Stripe Drag treasury telemetry, subscription dunning and duplicate-billing radar, raw-body webhook HMAC verification, and Astro/Python server blueprints.",
@@ -855,10 +857,10 @@
       "artifact_url": "https://github.com/avalonreset/legends-dataforseo/releases/download/v0.1.14/legends-dataforseo-0.1.14-bundle.tar.gz"
     },
     "legends-geogrid": {
-      "version": "0.3.2",
-      "commit": "0c4dfc88dbf0eddcfb126d4b4c37cb9fef99478d",
+      "version": "0.3.3",
+      "commit": "888deef813c5ee6820a0994501ff0f597f6b095f",
       "repo": "avalonreset/legends-geogrid",
-      "sha256": "57ccd587c8e5e29b9f130035c3b4ad918f5e88d8c22810dbc642bda6451c18d3",
+      "sha256": "5a52895ad01e0afed20d701257fad453fca701f844ff17c585ad91d932b9e7e1",
       "purpose": "Google Maps circular honeycomb 30-deep competitive ranking studies, Winnability relief topography, Local Leaders territory audit, Campaigns planner, 3-pane Street View storefront signage studio, Strategy Room, 5-page vector-hex PDF briefings, 7-stage deterministic planner, and embeddable geogrid-viewer/v1 report viewer.",
       "keywords": [
         "maps",
@@ -956,7 +958,7 @@
         "linux",
         "macos"
       ],
-      "artifact_url": "https://github.com/avalonreset/legends-geogrid/releases/download/v0.3.2/legends-geogrid-0.3.2-bundle.tar.gz"
+      "artifact_url": "https://github.com/avalonreset/legends-geogrid/releases/download/v0.3.3/legends-geogrid-0.3.3-bundle.tar.gz"
     },
     "legends-firecrawl": {
       "version": "0.3.9",

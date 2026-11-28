@@ -5,6 +5,11 @@ is `cto_legends/catalog.json` on the router repo main branch; users adopt it
 with `cto-legends sync`. The `schema` field gates manager compatibility: a
 manager refuses a catalog with a newer schema and asks for a manager update.
 
+## 1.0.84 - 2026-11-28
+
+- Update `legends-geogrid` to 0.3.3 (`888deef813c5`, release-tgz bundle SHA-256 `5a52895ad01e0afed20d701257fad453fca701f844ff17c585ad91d932b9e7e1`) with unified router skill pin and verified release checksums.
+- Update `legends-gohighlevel` to 0.3.8 (`0bea059905f3`, release-tgz bundle SHA-256 `2bfc34f4c87b69d124d4150a7416af8bb6bf5a18c6f6d08922700101d8e80c70`) with unified router skill pin and verified release checksums.
+
 ## 1.0.83 - 2026-11-27
 
 - Update `legends-geogrid` to 0.3.2 (`0c4dfc88dbf0`, release-tgz bundle SHA-256 `57ccd587c8e5e29b9f130035c3b4ad918f5e88d8c22810dbc642bda6451c18d3`) with static Companion basemap hotfix: real OpenFreeMap Dark street map from `file://` with zero keys and no server (bundled MapLibre classic Blob worker), no `tile.openstreetmap.org` requests from disk, OpenFreeMap Dark default over HTTP, visibility-aware map load deadlines, and hardened basemap switching; router `router_version` bumped to `0.2.26`.

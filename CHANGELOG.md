@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.2.27 - 2026-11-28
+
+- Ship bundled catalog `1.0.84` updating `legends-gohighlevel` to `0.3.8` (`0bea059905f3`, pure-API Account/Admin `user-create`, 1-command blank sub-account `location-provision` with duplicate Stripe customer guard, rebilling hold exclusion guards via `excluded_rebilling_location_ids` / `--exclude-location-ids` / `--no-hold`, preview-first `saas-hold-release`, `routes.json` route catalog, and synced router skill pin) and syncing `legends-geogrid` to `0.3.3` (`888deef813c5`).
+
 ## 0.2.26 - 2026-11-27
 
 - Ship bundled catalog `1.0.83` updating `legends-geogrid` to `0.3.2` (`0c4dfc88dbf0`, static Companion basemap hotfix: a Companion opened from `file://` now shows a real OpenFreeMap Dark street map with zero keys and no server via a bundled MapLibre classic Blob worker, never requests `tile.openstreetmap.org` from disk, defaults to OpenFreeMap Dark over HTTP too, counts map load deadlines only while the page is visible, and hardens basemap switching against superseded and post-destroy loads).
