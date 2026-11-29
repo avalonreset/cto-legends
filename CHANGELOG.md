@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.2.28 - 2026-11-29
+
+- Ship bundled catalog `1.0.85` updating `legends-gohighlevel` to `0.4.0` (`c03af4c5aac6`, dual-track sub-account + agency upgrade: `API_VERSION_2021_04` + actionable 403/400/422 error scrubbing, `subaccount-profile-set --verify`, `subaccount-profile-test`, `doctor --live --all-lanes` 20-lane scope diagnostics, graceful per-lane `subaccount-audit` and `profiles-matrix`, agency-only Business Profile skip in `subaccount-rebrand`, complete daily sub-account CRUD across contacts, opportunities, appointments, form/survey submissions, conversations, Custom Objects v2 relations, social posts, products, and invoices, plus refreshed dual-track docs and knowledge pack).
+
 ## 0.2.27 - 2026-11-28
 
 - Ship bundled catalog `1.0.84` updating `legends-gohighlevel` to `0.3.8` (`0bea059905f3`, pure-API Account/Admin `user-create`, 1-command blank sub-account `location-provision` with duplicate Stripe customer guard, rebilling hold exclusion guards via `excluded_rebilling_location_ids` / `--exclude-location-ids` / `--no-hold`, preview-first `saas-hold-release`, `routes.json` route catalog, and synced router skill pin) and syncing `legends-geogrid` to `0.3.3` (`888deef813c5`).
