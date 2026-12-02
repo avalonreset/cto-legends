@@ -1,13 +1,13 @@
 {
   "schema": 1,
-  "version": "1.0.86",
-  "router_version": "0.2.29",
+  "version": "1.0.87",
+  "router_version": "0.2.30",
   "modules": {
     "legends-empire": {
-      "version": "0.4.3",
-      "commit": "9cede43a11554c94b552a98410e7b63513af3df0",
+      "version": "0.4.4",
+      "commit": "f7c0d762f90fe4fcf8d439e11592a8bf839d7f2c",
       "repo": "avalonreset/legends-empire",
-      "sha256": "4835f3d5970f505a330c2e8c59361066ba9e477318c531d483b18bdcd9ee96c4",
+      "sha256": "eff69daee0755376f4deaa13256322e8c1b07e708f8befe51468fa9e743caed3",
       "purpose": "Markdown knowledge foundation with Ontology Engine, multi-vendor entry-chain auditing (steward entry-audit) and non-ratcheting health digests (steward digest). For vault cleanup and project or session review, invoke the named vault stewardship capability (legends-vault-stewardship), included in the same Empire installation. Agents name the selected workflow before checking readiness and performing work. Optional Home-ready shared-root structure supports standalone Empire projects and an independently authorized AI Marketing Hub Home headless capability layer without duplicate business records.",
       "keywords": [
         "empire",
@@ -144,13 +144,13 @@
         "linux",
         "macos"
       ],
-      "artifact_url": "https://github.com/avalonreset/legends-empire/releases/download/v0.4.3/legends-empire-0.4.3-bundle.tar.gz"
+      "artifact_url": "https://github.com/avalonreset/legends-empire/releases/download/v0.4.4/legends-empire-0.4.4-bundle.tar.gz"
     },
     "legends-hetzner": {
-      "version": "0.1.7",
+      "version": "0.1.8",
       "repo": "avalonreset/legends-hetzner",
-      "commit": "0cdcd3b24f40388bf52f4f7ba02daaedb7116b05",
-      "sha256": "083892123d5bad66292d55c5da4c717257340292f225c0c88dc52b939ee24fb3",
+      "commit": "a7f841ccd01bd3f27d4f36dbafe955544f8834ea",
+      "sha256": "a9d52867375a3b2654d5d05dccf9ac4c3764223ebce7245f1930973d38e11acf",
       "purpose": "Inspect Hetzner Cloud projects, scan Cost-Optimized CX/CAX stock with Fractional CTO sizing, prepare reviewed server plans, snipe scarce capacity safely, and attach a source-cited operations library to a selected Empire vault.",
       "keywords": [
         "hetzner",
@@ -231,7 +231,7 @@
       },
       "license": "MIT",
       "readiness": "doctor",
-      "artifact_url": "https://github.com/avalonreset/legends-hetzner/releases/download/v0.1.7/legends-hetzner-0.1.7-bundle.tar.gz"
+      "artifact_url": "https://github.com/avalonreset/legends-hetzner/releases/download/v0.1.8/legends-hetzner-0.1.8-bundle.tar.gz"
     },
     "legends-coolify": {
       "purpose": "Read-only Coolify operations and source-cited runbooks, standalone or attached to an Empire vault.",
@@ -374,10 +374,10 @@
         },
         "source": "release-tgz"
       },
-      "commit": "9884a00ce5d2d3b9e81df8d90b41d06ee13bb6eb",
-      "sha256": "a7ee4facaf9cf7c07e7ecca7242e80d72acddc74c9dab7fa2553118e2901d77d",
+      "commit": "55f314a436fbdf907263a8510f677685065a766b",
+      "sha256": "fbc675bf1c3cc44399b83f913e9d9271733f83efe75415814445dc8fbb4c4cb3",
       "license": "MIT",
-      "version": "0.1.5",
+      "version": "0.1.6",
       "discovery": {
         "instructions": [
           "README.md",
@@ -417,7 +417,7 @@
       "scope": "Portable Python CLI for zones, DNS inventory, nameservers, preview-first single-record upsert and exact-ID deletion. Source-cited Markdown knowledge pack, attachable Empire knowledge pack, and private Empire templates.",
       "dependencies": {},
       "readiness": "doctor",
-      "artifact_url": "https://github.com/avalonreset/legends-cloudflare/releases/download/v0.1.5/legends-cloudflare-0.1.5-bundle.tar.gz"
+      "artifact_url": "https://github.com/avalonreset/legends-cloudflare/releases/download/v0.1.6/legends-cloudflare-0.1.6-bundle.tar.gz"
     },
     "legends-astro": {
       "purpose": "Complete agency Astro lifecycle: Day-1 greenfield starter, multi-framework repo auditing, live/Firecrawl capture, asset localization, Astro v7 scaffolding, Day-2 article publishing and safe updating, regression manifest gating, Visual Digital Twin parity checks, build verification, and a source-cited knowledge vault.",
@@ -755,10 +755,10 @@
       "artifact_url": "https://github.com/avalonreset/legends-stripe/releases/download/v0.2.0/legends-stripe-0.2.0-bundle.tar.gz"
     },
     "legends-dataforseo": {
-      "version": "0.1.14",
-      "commit": "bffbd0e5e422022c28c71115d6065846231680c2",
+      "version": "0.1.15",
+      "commit": "fc29923c2707fb8ff6b11c25f2e062fca4aa585e",
       "repo": "avalonreset/legends-dataforseo",
-      "sha256": "1726db3a8cb9280da7e21fd747850a6e602f972bf83041ed453ac6b06cf70d0f",
+      "sha256": "f715d1670e003bf0ca2dcbd90365ad854cec7efcb479a28af3b7796f463e7930",
       "purpose": "53-route DataForSEO v3 catalog for search, Google Maps, Google Business Profile, fail-closed decoy SERP defense (resolve_poisoned_results), depth-aware resolve_goto_urls and allowlisted website_name domain mapping, Google 5x search-operator billing guard, Labs/LLM Mentions/Backlinks/Lighthouse/On-Page intelligence, and keyword research with complete saved offline evidence, integrity verification, and explicit reuse checks.",
       "keywords": [
         "seo",
@@ -854,7 +854,7 @@
         "linux",
         "macos"
       ],
-      "artifact_url": "https://github.com/avalonreset/legends-dataforseo/releases/download/v0.1.14/legends-dataforseo-0.1.14-bundle.tar.gz"
+      "artifact_url": "https://github.com/avalonreset/legends-dataforseo/releases/download/v0.1.15/legends-dataforseo-0.1.15-bundle.tar.gz"
     },
     "legends-geogrid": {
       "version": "0.3.3",
@@ -1467,10 +1467,10 @@
       "artifact_url": "https://github.com/avalonreset/legends-seedance/releases/download/v0.1.0/legends-seedance-0.1.0-bundle.tar.gz"
     },
     "legends-capcut": {
-      "version": "0.1.0",
-      "commit": "8c0f50e99bd1d8d88eeb8a8486b8d9daf6f413d1",
+      "version": "0.1.1",
+      "commit": "29c8a28b99a86b0bc06bbbb9e02808bdd781db43",
       "repo": "avalonreset/legends-capcut",
-      "sha256": "bb99b15c3c0b098cea3c7dbea24b2869a631d5e3f52ea98cddfed092ebf6964c",
+      "sha256": "0a9b248aeb1211d9645f14172c11f91adfa3c440e999b9ce07f11e9ff5779b6a",
       "purpose": "Agent-native CapCut Desktop editing: a bidirectional draft compiler and reader, strict validator, surgical single-scene patcher, perpetual six-frame storyboards, reveal-aware readability and overstay critic, beat sync, local effect and keymap discovery, optional Windows GUI playback watch, and a matching CLI and stdio MCP server.",
       "keywords": [
         "capcut",
@@ -1571,13 +1571,13 @@
         "macos"
       ],
       "readiness": "doctor",
-      "artifact_url": "https://github.com/avalonreset/legends-capcut/releases/download/v0.1.0/legends-capcut-0.1.0-bundle.tar.gz"
+      "artifact_url": "https://github.com/avalonreset/legends-capcut/releases/download/v0.1.1/legends-capcut-0.1.1-bundle.tar.gz"
     },
     "legends-captions": {
-      "version": "0.1.6",
-      "commit": "2d08345b61c1d00938e7d824ebb7d338b9ec0e33",
+      "version": "0.1.7",
+      "commit": "a014aa4599120692c848ecf5418ffccedf85cf83",
       "repo": "avalonreset/legends-captions",
-      "sha256": "365aa12a99a2bea385e7eae52053dcf21d204b53c24787e189cd507df596be8a",
+      "sha256": "70bce6d6061844e9b0ac2fa9f9d8fb57584f216c1f79a34b907e66645f48a936",
       "purpose": "Agentic video caption QA and rendering with contextual correction, alignment timing, and proof evidence.",
       "keywords": [
         "caption",
@@ -1663,12 +1663,12 @@
         "macos"
       ],
       "readiness": "doctor",
-      "artifact_url": "https://github.com/avalonreset/legends-captions/releases/download/v0.1.6/legends-captions-0.1.6-bundle.tar.gz"
+      "artifact_url": "https://github.com/avalonreset/legends-captions/releases/download/v0.1.7/legends-captions-0.1.7-bundle.tar.gz"
     },
     "legends-stable-audio-3": {
-      "version": "0.1.7",
+      "version": "0.1.8",
       "repo": "avalonreset/legends-stable-audio-3",
-      "commit": "31253e9c14b4d60fde3e06894ca770a765a8e18d",
+      "commit": "c13c18771c7b747480632a400e7782eda07754a4",
       "purpose": "Create instrumental music, sound effects, and continuous mixes.",
       "keywords": [
         "music",
@@ -1688,7 +1688,7 @@
         "macos",
         "linux"
       ],
-      "sha256": "9c6cbe128618a136e7d4e1d60ec0825d2425b2589b228acef7a1b307e4b96cd8",
+      "sha256": "8468c6554b81aaa56584bacbd145f6fb1eaaa14de22812c037addf20dd6ff520",
       "discovery": {
         "signals": [
           "make music",
@@ -1750,7 +1750,7 @@
         },
         "source": "release-tgz"
       },
-      "artifact_url": "https://github.com/avalonreset/legends-stable-audio-3/releases/download/v0.1.7/legends-stable-audio-3-0.1.7-bundle.tar.gz"
+      "artifact_url": "https://github.com/avalonreset/legends-stable-audio-3/releases/download/v0.1.8/legends-stable-audio-3-0.1.8-bundle.tar.gz"
     },
     "legends-hyperyap": {
       "version": "0.2.0",
@@ -1800,10 +1800,10 @@
       }
     },
     "legends-ambient-intelligence": {
-      "version": "0.1.6",
-      "commit": "8281058c134dc05b4600c034c78ec620e6c02637",
+      "version": "0.1.7",
+      "commit": "00f68951fefd0ebc53c95407ec268c05fa2b4b6f",
       "repo": "avalonreset/legends-ambient-intelligence",
-      "sha256": "0457235fab6dfd6ed6745f4f32f49a6f75958c4ec856b87f82be8fa710708699",
+      "sha256": "2a9375ccf8e201a78ef9bce98777af66c6a7e2057eb3dc5bebb69a66a42e1e08",
       "purpose": "Passive ambient audio capture, deduplicated archiving, offline transcription, and vault distillation.",
       "keywords": [
         "ambient",
@@ -1893,7 +1893,7 @@
         "macos"
       ],
       "readiness": "doctor",
-      "artifact_url": "https://github.com/avalonreset/legends-ambient-intelligence/releases/download/v0.1.6/legends-ambient-intelligence-0.1.6-bundle.tar.gz"
+      "artifact_url": "https://github.com/avalonreset/legends-ambient-intelligence/releases/download/v0.1.7/legends-ambient-intelligence-0.1.7-bundle.tar.gz"
     },
     "legends-temporal": {
       "version": "0.2.0",
@@ -2003,10 +2003,10 @@
       "artifact_url": "https://github.com/avalonreset/legends-temporal/releases/download/v0.2.0/legends-temporal-0.2.0-bundle.tar.gz"
     },
     "legends-jev": {
-      "version": "0.2.6",
-      "commit": "34a978fa169bfe71e73327c1faa3bfaf30960193",
+      "version": "0.2.7",
+      "commit": "6fcaa254db9abc651900f8894964185405b59b78",
       "repo": "avalonreset/legends-jev",
-      "sha256": "d21a58596329dc57f7022d45c67d5f5f114368fbf81bdc9f02bb08f9b1bb2615",
+      "sha256": "e0aea39a0c6ea3f85a0828c8a684257364b61c3ba2ff242712a014bd41ca6427",
       "purpose": "Typed optical recognition (OCR), storefront signage verification, and decision advice for computer use, application control and browser action selection from supplied text evidence, local images, and candidates.",
       "keywords": [
         "jev",
@@ -2092,7 +2092,7 @@
       },
       "license": "MIT",
       "readiness": "doctor",
-      "artifact_url": "https://github.com/avalonreset/legends-jev/releases/download/v0.2.6/legends-jev-0.2.6-bundle.tar.gz"
+      "artifact_url": "https://github.com/avalonreset/legends-jev/releases/download/v0.2.7/legends-jev-0.2.7-bundle.tar.gz"
     },
     "legends-buzz": {
       "version": "0.2.0",
@@ -2245,10 +2245,10 @@
         ],
         "source": "release-tgz"
       },
-      "commit": "e42eecf0d7f5d5f2661dc9de785cbfcc62ff5398",
-      "sha256": "6e5b892eaea1475cddd972091e834964d2d936979a7b06995b0f6a77af8207b5",
+      "commit": "ea29ab9fdfaf64edb329e0fb70df4cbb204dc133",
+      "sha256": "52454d806f8e63dc31c2ac4403905730fc79080c8ee416c26736d798d98ef4e3",
       "license": "MIT",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "keywords": [
         "a2ui",
         "generative-ui",
@@ -2314,7 +2314,7 @@
       ],
       "dependencies": {},
       "readiness": "doctor",
-      "artifact_url": "https://github.com/avalonreset/legends-a2ui/releases/download/v0.1.0/legends-a2ui-0.1.0-bundle.tar.gz"
+      "artifact_url": "https://github.com/avalonreset/legends-a2ui/releases/download/v0.1.1/legends-a2ui-0.1.1-bundle.tar.gz"
     },
     "legends-github": {
       "version": "0.2.6",

@@ -187,7 +187,12 @@ def audit_package_versions(root: Path, tree_ver: str | None) -> list[Check]:
             continue
         m = DUNDER_VERSION_RE.search(text)
         if m:
-            found[init.relative_to(root).as_posix()] = m.group(1)
+            ver = m.group(1)
+            # Dynamic VERSION-file loaders (e.g., grant_engine/__init__.py) keep a
+            # "0.0.0" fallback string inside an exception handler; trust root VERSION.
+            if ver == "0.0.0" and (root / "VERSION").is_file() and "VERSION" in text:
+                continue
+            found[init.relative_to(root).as_posix()] = ver
     if tree_ver is None:
         return [Check(None, "in-package versions join tree version",
                       "no authoritative tree version to compare")]

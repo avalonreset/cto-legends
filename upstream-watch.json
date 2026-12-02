@@ -1,0 +1,415 @@
+{
+  "schema": 1,
+  "updated": "2026-12-02",
+  "policy": "Zero-cost read-only upstream version sentinel for all 24 public CTO Legends modules. Detects new vendor releases, CLI versions, SDK majors, and official MCP servers, writing a report to inbox and queuing Stage 1 Radar BL-* items for ops-stipend-filler when genuine drift appears.",
+  "modules": {
+    "legends-a2ui": {
+      "priority": "P1",
+      "last_audited": "2026-12-02",
+      "watches": [
+        {
+          "kind": "github_release",
+          "target": "google/A2UI",
+          "baseline": "python/a2ui-adk/v0.4.0",
+          "notes": "Official A2UI spec and catalog releases"
+        },
+        {
+          "kind": "npm",
+          "target": "@a2ui/lit",
+          "baseline": "0.17.0",
+          "notes": "Official A2UI Lit renderer package"
+        }
+      ]
+    },
+    "legends-ambient-intelligence": {
+      "priority": "P2",
+      "last_audited": "2026-12-02",
+      "watches": [
+        {
+          "kind": "pypi",
+          "target": "faster-whisper",
+          "baseline": "1.2.1",
+          "notes": "Local Whisper ASR backend"
+        },
+        {
+          "kind": "pypi",
+          "target": "nemo-toolkit",
+          "baseline": "3.0.0",
+          "notes": "NVIDIA NeMo Parakeet ASR backend"
+        }
+      ]
+    },
+    "legends-astro": {
+      "priority": "P1",
+      "last_audited": "2026-12-02",
+      "watches": [
+        {
+          "kind": "npm",
+          "target": "astro",
+          "baseline": "7.4.14",
+          "notes": "Astro framework major/minor releases"
+        },
+        {
+          "kind": "npm",
+          "target": "@astrojs/cloudflare",
+          "baseline": "14.4.10",
+          "notes": "Astro Cloudflare adapter"
+        }
+      ]
+    },
+    "legends-buzz": {
+      "priority": "P1",
+      "last_audited": "2026-12-02",
+      "watches": [
+        {
+          "kind": "github_release",
+          "target": "block/buzz-app",
+          "baseline": "v1.0.11",
+          "notes": "Block Buzz 1.x CLI & desktop releases"
+        },
+        {
+          "kind": "github_release",
+          "target": "block/buzz",
+          "baseline": "desktop-v0.5.30",
+          "notes": "Block Buzz relay & NIP specs"
+        }
+      ]
+    },
+    "legends-capcut": {
+      "priority": "P2",
+      "last_audited": "2026-12-02",
+      "watches": [
+        {
+          "kind": "pypi",
+          "target": "pillow",
+          "baseline": "13.0.0",
+          "notes": "Storyboard & readability image processing"
+        }
+      ]
+    },
+    "legends-captions": {
+      "priority": "P2",
+      "last_audited": "2026-12-02",
+      "watches": [
+        {
+          "kind": "pypi",
+          "target": "faster-whisper",
+          "baseline": "1.2.1",
+          "notes": "Word-level alignment backend"
+        }
+      ]
+    },
+    "legends-cloudflare": {
+      "priority": "P1",
+      "last_audited": "2026-12-02",
+      "watches": [
+        {
+          "kind": "npm",
+          "target": "wrangler",
+          "baseline": "4.170.0",
+          "notes": "Cloudflare Wrangler CLI"
+        },
+        {
+          "kind": "github_release",
+          "target": "cloudflare/cloudflared",
+          "baseline": "2026.11.2",
+          "notes": "Cloudflare Tunnel daemon"
+        }
+      ]
+    },
+    "legends-coolify": {
+      "priority": "P0",
+      "last_audited": "2026-12-02",
+      "watches": [
+        {
+          "kind": "github_release",
+          "target": "coollabsio/coolify",
+          "baseline": "v4.7.10",
+          "notes": "Coolify v4 API endpoints, pagination, and Traefik defaults"
+        },
+        {
+          "kind": "github_release",
+          "target": "coollabsio/coolify-cli",
+          "baseline": "v1.11.0",
+          "notes": "Official Coolify CLI"
+        }
+      ]
+    },
+    "legends-dataforseo": {
+      "priority": "P0",
+      "last_audited": "2026-12-02",
+      "watches": [
+        {
+          "kind": "npm",
+          "target": "dataforseo-mcp-server",
+          "baseline": "3.1.4",
+          "notes": "Official DataForSEO MCP server"
+        }
+      ]
+    },
+    "legends-empire": {
+      "priority": "P1",
+      "last_audited": "2026-12-02",
+      "watches": [
+        {
+          "kind": "github_release",
+          "target": "obsidianmd/obsidian-releases",
+          "baseline": "v1.15.1",
+          "notes": "Obsidian vault & CLI compatibility"
+        }
+      ]
+    },
+    "legends-firecrawl": {
+      "priority": "P0",
+      "last_audited": "2026-12-02",
+      "watches": [
+        {
+          "kind": "npm",
+          "target": "firecrawl-cli",
+          "baseline": "1.30.0",
+          "notes": "Firecrawl CLI floor and v2 route parity"
+        },
+        {
+          "kind": "npm",
+          "target": "firecrawl-mcp",
+          "baseline": "3.42.0",
+          "notes": "Official Firecrawl MCP tool catalog"
+        },
+        {
+          "kind": "github_release",
+          "target": "firecrawl/firecrawl",
+          "baseline": "v2.11.0",
+          "notes": "Firecrawl OpenAPI v2 releases"
+        }
+      ]
+    },
+    "legends-geogrid": {
+      "priority": "P0",
+      "last_audited": "2026-12-02",
+      "watches": [
+        {
+          "kind": "npm",
+          "target": "maplibre-gl",
+          "baseline": "6.20.0",
+          "notes": "MapLibre GL basemap renderer"
+        }
+      ]
+    },
+    "legends-github": {
+      "priority": "P1",
+      "last_audited": "2026-12-02",
+      "watches": [
+        {
+          "kind": "github_release",
+          "target": "cli/cli",
+          "baseline": "v2.106.0",
+          "notes": "GitHub CLI (gh) releases"
+        },
+        {
+          "kind": "github_release",
+          "target": "github/github-mcp-server",
+          "baseline": "v2.3.0",
+          "notes": "Official GitHub MCP server"
+        }
+      ]
+    },
+    "legends-gohighlevel": {
+      "priority": "P0",
+      "last_audited": "2026-12-02",
+      "watches": [
+        {
+          "kind": "npm",
+          "target": "@gohighlevel/api-client",
+          "baseline": "3.1.1",
+          "notes": "Official GoHighLevel API v2 SDK"
+        }
+      ]
+    },
+    "legends-grant": {
+      "priority": "P1",
+      "last_audited": "2026-12-02",
+      "watches": [
+        {
+          "kind": "github_release",
+          "target": "HHS/simpler-grants-gov",
+          "baseline": "2026.12.02-2",
+          "notes": "Simpler.Grants.gov REST v1 API releases"
+        },
+        {
+          "kind": "github_release",
+          "target": "fedspendingtransparency/usaspending-api",
+          "baseline": "2021-03-23",
+          "notes": "USAspending API v2 releases"
+        },
+        {
+          "kind": "pypi",
+          "target": "pypdf",
+          "baseline": "7.2.0",
+          "notes": "Optional PDF extraction dependency bound"
+        }
+      ]
+    },
+    "legends-hetzner": {
+      "priority": "P1",
+      "last_audited": "2026-12-02",
+      "watches": [
+        {
+          "kind": "github_release",
+          "target": "hetznercloud/cli",
+          "baseline": "v1.72.0",
+          "notes": "Hetzner hcloud CLI releases"
+        },
+        {
+          "kind": "pypi",
+          "target": "hcloud",
+          "baseline": "2.28.0",
+          "notes": "Official Hetzner Cloud Python SDK"
+        }
+      ]
+    },
+    "legends-hyperyap": {
+      "priority": "P1",
+      "last_audited": "2026-12-02",
+      "watches": [
+        {
+          "kind": "github_release",
+          "target": "Kieirra/murmure",
+          "baseline": "2.0.3",
+          "notes": "Upstream Murmure dictation bug fixes"
+        },
+        {
+          "kind": "npm",
+          "target": "@tauri-apps/cli",
+          "baseline": "2.13.0",
+          "notes": "Tauri 2.x desktop framework releases"
+        }
+      ]
+    },
+    "legends-jev": {
+      "priority": "P1",
+      "last_audited": "2026-12-02",
+      "watches": [
+        {
+          "kind": "pypi",
+          "target": "pillow",
+          "baseline": "13.0.0",
+          "notes": "Optical image preprocessing"
+        }
+      ]
+    },
+    "legends-obs": {
+      "priority": "P2",
+      "last_audited": "2026-12-02",
+      "watches": [
+        {
+          "kind": "github_release",
+          "target": "obsproject/obs-studio",
+          "baseline": "33.0.3",
+          "notes": "OBS Studio & obs-websocket v5 protocol releases"
+        }
+      ]
+    },
+    "legends-seedance": {
+      "priority": "P1",
+      "last_audited": "2026-12-02",
+      "watches": [
+        {
+          "kind": "pypi",
+          "target": "pillow",
+          "baseline": "13.0.0",
+          "notes": "Masking & compositing dependency"
+        }
+      ]
+    },
+    "legends-stable-audio-3": {
+      "priority": "P2",
+      "last_audited": "2026-12-02",
+      "watches": [
+        {
+          "kind": "pypi",
+          "target": "diffusers",
+          "baseline": "0.43.0",
+          "notes": "Stable Audio diffusers runtime"
+        },
+        {
+          "kind": "pypi",
+          "target": "soundfile",
+          "baseline": "0.14.0",
+          "notes": "WAV audio output runtime"
+        }
+      ]
+    },
+    "legends-stripe": {
+      "priority": "P0",
+      "last_audited": "2026-12-02",
+      "watches": [
+        {
+          "kind": "github_release",
+          "target": "stripe/stripe-cli",
+          "baseline": "v1.55.17",
+          "notes": "Stripe CLI releases"
+        },
+        {
+          "kind": "npm",
+          "target": "stripe",
+          "baseline": "23.2.0",
+          "notes": "Official Stripe SDK (tracks latest API version releases)"
+        }
+      ]
+    },
+    "legends-temporal": {
+      "priority": "P0",
+      "last_audited": "2026-12-02",
+      "watches": [
+        {
+          "kind": "github_release",
+          "target": "temporalio/temporal",
+          "baseline": "v1.32.2",
+          "notes": "Temporal Server releases"
+        },
+        {
+          "kind": "github_release",
+          "target": "temporalio/ui",
+          "baseline": "v2.58.1",
+          "notes": "Temporal Web UI releases"
+        },
+        {
+          "kind": "github_release",
+          "target": "temporalio/cli",
+          "baseline": "v1.10.1",
+          "notes": "Temporal CLI releases"
+        },
+        {
+          "kind": "github_release",
+          "target": "temporalio/temporal-mcp",
+          "baseline": "v0.0.8",
+          "notes": "Official Temporal MCP server"
+        },
+        {
+          "kind": "pypi",
+          "target": "temporalio",
+          "baseline": "1.37.0",
+          "notes": "Temporal Python SDK (watch for 2.0 breaking changes)"
+        }
+      ]
+    },
+    "legends-youtube": {
+      "priority": "P0",
+      "last_audited": "2026-12-02",
+      "watches": [
+        {
+          "kind": "github_release",
+          "target": "yt-dlp/yt-dlp",
+          "baseline": "2026.11.23",
+          "notes": "yt-dlp security & extractor releases"
+        },
+        {
+          "kind": "pypi",
+          "target": "yt-dlp-ejs",
+          "baseline": "0.8.0",
+          "notes": "yt-dlp JS challenge solver runtime"
+        }
+      ]
+    }
+  }
+}
