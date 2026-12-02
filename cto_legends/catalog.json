@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "version": "1.0.85",
-  "router_version": "0.2.28",
+  "version": "1.0.86",
+  "router_version": "0.2.29",
   "modules": {
     "legends-empire": {
       "version": "0.4.3",
@@ -283,10 +283,10 @@
         },
         "source": "release-tgz"
       },
-      "commit": "cc646c6de14d8d96ab7229bcb3038dc0895054aa",
-      "sha256": "4a55a4490f3459600559ac2a639ae4115d10eb9a225613a1237f23e35282e655",
+      "commit": "8be59f42139c500b5ac79a4591e9b484bff703d7",
+      "sha256": "b505f0baf492749436886a03e85e0176354285bc33832806e0cae16b94800bd3",
       "license": "MIT",
-      "version": "0.2.5",
+      "version": "0.3.0",
       "discovery": {
         "instructions": [
           "README.md",
@@ -330,7 +330,7 @@
       "scope": "Portable Python CLI for inventory, deployment history, resource status, environment names, backup schedules and advisory plans. Packaged knowledge library with optional versioned Empire attachment. No deployment or configuration mutation.",
       "dependencies": {},
       "readiness": "doctor",
-      "artifact_url": "https://github.com/avalonreset/legends-coolify/releases/download/v0.2.5/legends-coolify-0.2.5-bundle.tar.gz"
+      "artifact_url": "https://github.com/avalonreset/legends-coolify/releases/download/v0.3.0/legends-coolify-0.3.0-bundle.tar.gz"
     },
     "legends-cloudflare": {
       "purpose": "Cloudflare DNS automation with reviewed change plans, readback checks and a source-cited knowledge vault.",
@@ -694,10 +694,10 @@
         },
         "source": "release-tgz"
       },
-      "commit": "133feb34ae9fee73225c9a45462fc78e061bf75c",
-      "sha256": "a78566616c3cc0ca5a0a6c44b10539492213f2aef8085f6be7a31bdc2ff55019",
+      "commit": "cab80e61c117d4c8ce65d28f9c37a4b65711a2bd",
+      "sha256": "8e9eac434d22840c070b5dc062d93a0da3893a3c0196c9845340f8a084521823",
       "license": "MIT",
-      "version": "0.1.5",
+      "version": "0.2.0",
       "discovery": {
         "instructions": [
           "README.md",
@@ -752,7 +752,7 @@
       "scope": "Dependency-free Python 3.11+ CLI for Stripe .env price-ID governance, product catalog lint, preview-first price ladder sync, orphan-free B2B Hosted Invoicing, cent-exact Stripe Drag treasury reconciliation, subscription dunning and double-billing radar, constant-time webhook HMAC verification, Astro/Python server blueprints, and attachable Empire knowledge pack.",
       "dependencies": {},
       "readiness": "doctor",
-      "artifact_url": "https://github.com/avalonreset/legends-stripe/releases/download/v0.1.5/legends-stripe-0.1.5-bundle.tar.gz"
+      "artifact_url": "https://github.com/avalonreset/legends-stripe/releases/download/v0.2.0/legends-stripe-0.2.0-bundle.tar.gz"
     },
     "legends-dataforseo": {
       "version": "0.1.14",
@@ -961,10 +961,10 @@
       "artifact_url": "https://github.com/avalonreset/legends-geogrid/releases/download/v0.3.3/legends-geogrid-0.3.3-bundle.tar.gz"
     },
     "legends-firecrawl": {
-      "version": "0.3.9",
-      "commit": "2631d6c6a60fa06672edb98b48b8b538464b0c1a",
+      "version": "0.4.0",
+      "commit": "691b3b483a6c567305cbddd580bc5f9dd301d818",
       "repo": "avalonreset/legends-firecrawl",
-      "sha256": "1a326d4f6b688013bfd64de657e2f268c92c68deb1fa62055a3f7090c15d361c",
+      "sha256": "6123d08239b07d52032d9a204c69a164620f093eacde057e0394bce004a9ba35",
       "purpose": "15-route Firecrawl v2 web operations (scrape, crawl, map, search, developer, research, parse, agent, interact, monitor, search-feedback), allowlisted website_name SERP target resolution, fail-closed scrape-serp verified-SERP guard, and Alexandria queries with complete saved offline evidence, integrity verification, and explicit reuse checks.",
       "keywords": [
         "firecrawl",
@@ -1048,13 +1048,13 @@
         "macos"
       ],
       "readiness": "doctor",
-      "artifact_url": "https://github.com/avalonreset/legends-firecrawl/releases/download/v0.3.9/legends-firecrawl-0.3.9-bundle.tar.gz"
+      "artifact_url": "https://github.com/avalonreset/legends-firecrawl/releases/download/v0.4.0/legends-firecrawl-0.4.0-bundle.tar.gz"
     },
     "legends-grant": {
-      "version": "0.3.5",
-      "commit": "8a5f4bd14433c61474b14b12b71be1bbfdf29689",
+      "version": "0.4.0",
+      "commit": "ede5d8ec0659550093186c4f4be2a7b178673ec1",
       "repo": "avalonreset/legends-grant",
-      "sha256": "3e2f33b092b8d574a68827365989e95963a46d8f9d342f6892c7c81193c8673f",
+      "sha256": "a4ec1954694b11a3561b92b1ca8b3c2584f41d923b80de05eab7ed2a09f70484",
       "purpose": "Discover US grants, collect evidence, review eligibility and draft evidence-linked grant proposals for businesses, nonprofits, tribes, governments, researchers and individuals.",
       "keywords": [
         "grant",
@@ -1150,13 +1150,13 @@
       ],
       "readiness": "doctor",
       "license": "MIT",
-      "artifact_url": "https://github.com/avalonreset/legends-grant/releases/download/v0.3.5/legends-grant-0.3.5-bundle.tar.gz"
+      "artifact_url": "https://github.com/avalonreset/legends-grant/releases/download/v0.4.0/legends-grant-0.4.0-bundle.tar.gz"
     },
     "legends-youtube": {
-      "version": "0.2.1",
-      "commit": "cb7aa7a20491816b60cad87cc50d29570253421f",
+      "version": "0.3.0",
+      "commit": "86c824e8352341f809c6b72a404392a040f476c9",
       "repo": "avalonreset/legends-youtube",
-      "sha256": "210807cba2d76ae0873f13ebaaebf202b5441d4871c68f1bdb65a64e0649c970",
+      "sha256": "23cac76b183cea7422908b0375b6fe0f1936c9f324362ed5e24e759f490ded57",
       "purpose": "Operate YouTube channels over Data API v3 and Analytics API v2 with ETag-guarded lossless metadata updates, quota-cost wave planning, 0-quota public readback and outlier scouting, sourced CTR/retention A/B scorecards, Studio quiz and chapter validators, SHA-256 frozen private-draft uploads, repeatable yt-dlp source pulls, transcripts, search, and word-timed clip-building (legends-yt-dlp), and an attachable 18-file Empire knowledge pack.",
       "keywords": [
         "youtube",
@@ -1293,7 +1293,7 @@
         "macos"
       ],
       "readiness": "doctor",
-      "artifact_url": "https://github.com/avalonreset/legends-youtube/releases/download/v0.2.1/legends-youtube-0.2.1-bundle.tar.gz"
+      "artifact_url": "https://github.com/avalonreset/legends-youtube/releases/download/v0.3.0/legends-youtube-0.3.0-bundle.tar.gz"
     },
     "legends-obs": {
       "version": "0.1.7",
@@ -1753,9 +1753,9 @@
       "artifact_url": "https://github.com/avalonreset/legends-stable-audio-3/releases/download/v0.1.7/legends-stable-audio-3-0.1.7-bundle.tar.gz"
     },
     "legends-hyperyap": {
-      "version": "0.1.7",
+      "version": "0.2.0",
       "repo": "avalonreset/legends-hyperyap",
-      "commit": "26889fa11ea4e2fe70b8c8a3122e5622586729c2",
+      "commit": "94b20f65f355b4209ad37a0b9f13d0492489fb1e",
       "purpose": "Local voice typing, dictation, and app-focused paste.",
       "keywords": [
         "voice",
@@ -1774,7 +1774,7 @@
         "macos",
         "linux"
       ],
-      "sha256": "e19af573f3825d6154bc2aea8096f8fa9ddeb34c59c930342baa3c553e6a466c",
+      "sha256": "9d0259702b6b02ecd5110042d436a49fc8665fec4ebab075463ee9e38954f31f",
       "next": "v0.1.4 ships source only; platform installer binaries are pending. Follow the README for the current install path. Model downloads and native permissions need user setup.",
       "discovery": {
         "signals": [
@@ -1896,10 +1896,10 @@
       "artifact_url": "https://github.com/avalonreset/legends-ambient-intelligence/releases/download/v0.1.6/legends-ambient-intelligence-0.1.6-bundle.tar.gz"
     },
     "legends-temporal": {
-      "version": "0.1.2",
-      "commit": "a6fcc58f451cab866919650a91bab8a70114e4cd",
+      "version": "0.2.0",
+      "commit": "7f04f3fb79745456af416bc6807a10f08b31c820",
       "repo": "avalonreset/legends-temporal",
-      "sha256": "fdadbfa3f13b44d8bd95a64e8ebe058284f540ad8bae4b5eb78efae846de4da3",
+      "sha256": "1c2fe0666dbe43fddd1dc1fb2bcbc13a1ab50dd6f398c04eb02d5533602065d9",
       "purpose": "Operate local, self-hosted, or Temporal Cloud clusters with durable cron and interval schedules, one-shot start_delay timers, first-class cto-legends --module scheduling, orphaned-queue and declarative inventory drift auditing (audit), local SQLite/Docker Compose/systemd cluster bootstrap (bootstrap), zero-rewrite 11-field ScriptJob and AgentJob workers across split control and exec task queues, compact event-history failure diagnosis, a 10-tool stdio MCP server, and a 7-note Empire knowledge pack.",
       "keywords": [
         "temporal",
@@ -2000,7 +2000,7 @@
         "macos"
       ],
       "readiness": "doctor",
-      "artifact_url": "https://github.com/avalonreset/legends-temporal/releases/download/v0.1.2/legends-temporal-0.1.2-bundle.tar.gz"
+      "artifact_url": "https://github.com/avalonreset/legends-temporal/releases/download/v0.2.0/legends-temporal-0.2.0-bundle.tar.gz"
     },
     "legends-jev": {
       "version": "0.2.6",
@@ -2095,10 +2095,10 @@
       "artifact_url": "https://github.com/avalonreset/legends-jev/releases/download/v0.2.6/legends-jev-0.2.6-bundle.tar.gz"
     },
     "legends-buzz": {
-      "version": "0.1.3",
-      "commit": "0d2083101c3f4bd34af536328160d6c0e12e2a9e",
+      "version": "0.2.0",
+      "commit": "5b04d21cae983c0eda2e78995f1262e92547ef0c",
       "repo": "avalonreset/legends-buzz",
-      "sha256": "a57ea1ee1847f5b477bd8b4f7272a2a505eefb08cf95e6d8ae1002571ea4ed81",
+      "sha256": "91a92cf190001046bcf1d2feec7e5e3732f0ec18a45df7492f3589b0c2196219",
       "purpose": "Self-hosted Block Buzz Nostr relay operations, 26-domain MCP-to-CLI agent routing, NIP-29/NIP-OA/NIP-FI membership diagnostics, connected-component reply thread reconstruction, 5-gate attachment inspection, and desktop PE/asset verification.",
       "keywords": [
         "buzz",
@@ -2198,7 +2198,7 @@
         "macos"
       ],
       "readiness": "doctor",
-      "artifact_url": "https://github.com/avalonreset/legends-buzz/releases/download/v0.1.3/legends-buzz-0.1.3-bundle.tar.gz"
+      "artifact_url": "https://github.com/avalonreset/legends-buzz/releases/download/v0.2.0/legends-buzz-0.2.0-bundle.tar.gz"
     },
     "legends-a2ui": {
       "purpose": "Offline-first A2UI v1.0, v0.9.1, v0.9, and v0.8 toolkit: strict schema and graph validation, deterministic v0.8/v0.9-to-v1.0 normalization, curated interactive surface composition, zero-coupling JSON-to-A2UI projection (project), zero-daemon static HTML previewing, Precision Noir React/WebCore/Lit renderer scaffolding, pinned a2ui-project/a2ui spec lookup, and an attachable Empire knowledge pack.",

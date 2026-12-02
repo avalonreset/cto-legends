@@ -5,6 +5,17 @@ is `cto_legends/catalog.json` on the router repo main branch; users adopt it
 with `cto-legends sync`. The `schema` field gates manager compatibility: a
 manager refuses a catalog with a newer schema and asks for a manager update.
 
+## 1.0.86 - 2026-12-02
+
+- Update `legends-buzz` to 0.2.0 (`5b04d21cae98`, release-tgz bundle SHA-256 `91a92cf190001046bcf1d2feec7e5e3732f0ec18a45df7492f3589b0c2196219`) with unified router skill pin and verified release checksums.
+- Update `legends-coolify` to 0.3.0 (`8be59f42139c`, release-tgz bundle SHA-256 `b505f0baf492749436886a03e85e0176354285bc33832806e0cae16b94800bd3`) with unified router skill pin and verified release checksums.
+- Update `legends-firecrawl` to 0.4.0 (`691b3b483a6c`, release-tgz bundle SHA-256 `6123d08239b07d52032d9a204c69a164620f093eacde057e0394bce004a9ba35`) with unified router skill pin and verified release checksums.
+- Update `legends-grant` to 0.4.0 (`ede5d8ec0659`, release-tgz bundle SHA-256 `a4ec1954694b11a3561b92b1ca8b3c2584f41d923b80de05eab7ed2a09f70484`) with unified router skill pin and verified release checksums.
+- Update `legends-hyperyap` to 0.2.0 (`94b20f65f355`, guided codeload-zip SHA-256 `9d0259702b6b02ecd5110042d436a49fc8665fec4ebab075463ee9e38954f31f`) with unified router skill pin and verified release checksums.
+- Update `legends-stripe` to 0.2.0 (`cab80e61c117`, release-tgz bundle SHA-256 `8e9eac434d22840c070b5dc062d93a0da3893a3c0196c9845340f8a084521823`) with unified router skill pin and verified release checksums.
+- Update `legends-temporal` to 0.2.0 (`7f04f3fb7974`, release-tgz bundle SHA-256 `1c2fe0666dbe43fddd1dc1fb2bcbc13a1ab50dd6f398c04eb02d5533602065d9`) with unified router skill pin and verified release checksums.
+- Update `legends-youtube` to 0.3.0 (`86c824e83523`, release-tgz bundle SHA-256 `23cac76b183cea7422908b0375b6fe0f1936c9f324362ed5e24e759f490ded57`) with unified router skill pin and verified release checksums.
+
 ## 1.0.85 - 2026-11-29
 
 - Update `legends-gohighlevel` to 0.4.0 (`c03af4c5aac6`, release-tgz bundle SHA-256 `76da2ed0ef6e4eb961d7c378f961f4e5c7eedb40b2fc21e5fb2e77a7806a7c0d`) with unified router skill pin and verified release checksums.
