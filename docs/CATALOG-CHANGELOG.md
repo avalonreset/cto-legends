@@ -5,6 +5,16 @@ is `cto_legends/catalog.json` on the router repo main branch; users adopt it
 with `cto-legends sync`. The `schema` field gates manager compatibility: a
 manager refuses a catalog with a newer schema and asks for a manager update.
 
+## 1.0.88 - 2026-12-04
+
+- Update `legends-ambient-intelligence` to 0.2.0 (`6dd040ddacdc`, release-tgz bundle SHA-256 `33717fcd363294de19e9cac2d66b3ee91ea2c8fe6d29a582698cb570b47a2235`) with unified router skill pin and verified release checksums.
+- Update `legends-captions` to 0.2.0 (`e09ce4260833`, release-tgz bundle SHA-256 `4fa13535fce4c92057fb2f991d463f8d82b5ad607ef44a02150f264ca6dce780`) with unified router skill pin and verified release checksums.
+- Update `legends-dataforseo` to 0.2.0 (`05ae07590b40`, release-tgz bundle SHA-256 `d6dd826ed2d9d702d06d6e6421443c2ae88f23d97371ae910fec34e11fe41dea`) with unified router skill pin and verified release checksums.
+- Update `legends-github` to 0.3.0 (`aca46aaf2dad`, release-tgz bundle SHA-256 `0dc49b270c7960f92c70a67cb48243595d8f1961b474f96ffc4cfa84fbba2ab3`) with unified router skill pin and verified release checksums.
+- Update `legends-hetzner` to 0.2.0 (`8f5f1b037680`, release-tgz bundle SHA-256 `620853bba6a840454e248b8038bb9cfa4adf7bdf1762de8e328546451c898ba1`) with unified router skill pin and verified release checksums.
+- Update `legends-jev` to 0.3.0 (`5a0689a2fd05`, release-tgz bundle SHA-256 `6b3b8416a70585e4f41a1651559603b016d6e060efff5707e52bc91a87f6821c`) with unified router skill pin and verified release checksums.
+- Update `legends-stable-audio-3` to 0.2.0 (`8a2141123620`, release-tgz bundle SHA-256 `5354eb4fc701ed17f48373c9d08ec6969dd333bc1f6716f031e5f0d4cfbb31ad`) with unified router skill pin and verified release checksums.
+
 ## 1.0.87 - 2026-12-02
 
 - Update `legends-a2ui` to 0.1.1 (`ea29ab9fdfaf`, release-tgz bundle SHA-256 `52454d806f8e63dc31c2ac4403905730fc79080c8ee416c26736d798d98ef4e3`) with unified router skill pin and verified release checksums.
