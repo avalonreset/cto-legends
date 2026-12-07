@@ -879,7 +879,7 @@
       "dependencies": {
         "legends-dataforseo": "0.1.11"
       },
-      "scope": "Self-contained static HTML competitive map companion (study.py --open) with 5 studio views (Rankings, Local Leaders, Campaigns, Keyword Stuffing, Strategy Room), 30-layer marching-squares topography and Winnability relief, coastline/river polygon clipping, 7-stage deterministic planner (study.py plan), 3-pane storefront signage audit with optional legends-jev optical checks, embeddable geogrid-viewer/v1 report viewer, and 5-page vector-hex PDF strategy reports. Ships with a zero-credit 6-mile, 458-pin South Philadelphia starter study (Cosmi's Deli across sandwich shop, hoagie, and cheesesteak) out of the box.",
+      "scope": "Self-contained static HTML competitive map companion (study.py --open) with 5 studio views (Rankings, Local Leaders, Campaigns, Keyword Stuffing, Strategy Room), 30-layer marching-squares topography and Winnability relief, coastline/river polygon clipping, 7-stage deterministic planner (study.py plan), 3-pane storefront signage audit with optional legends-jev optical checks, embeddable geogrid-viewer/v1 report viewer, and 5-page vector-hex PDF strategy reports. Ships with a zero-credit 6-mile, 513-pin South Philadelphia starter study (Cosmi's Deli across sandwich shop, hoagie, and cheesesteak) out of the box.",
       "discovery": {
         "signals": [
           "local visibility",

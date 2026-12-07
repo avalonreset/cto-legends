@@ -121,7 +121,7 @@ CTO Legends stays 100% local, free, and MIT open source. That does not change.
 If you want pay-per-run audits without vendor accounts or subscriptions, [Legends Gambit](https://cto-legends.com/gambit) (**Legends Gambit: SEO MCP Server & Market Intelligence (by CTO Legends)**, open beta) is one optional MCP intelligence plug-in beside it:
 
 - One Streamable HTTP endpoint (`https://gambit.cto-legends.com/mcp`) and one Bearer API key. Works in Claude Code, Cursor, Antigravity, Claude Desktop, and OpenCode (open read-only `initialize` and `tools/list` discovery)
-- Non-expiring prepaid wallet ($10 starter top-up), zero vendor accounts, zero subscriptions
+- Non-expiring prepaid wallet ($8 starter pack), zero vendor accounts, zero subscriptions
 - From $0.05/run: verified SERP ($0.05), keyword demand ($0.05 for up to 25 keywords), competitor teardown ($0.15), market dossier ($0.50), and circular hexagonal Google Maps rank grids ($0.04/hex point: $0.76 for 19 pts, $1.48 for 37 pts, up to $6.76 for 169 pts across 0.5-50 km radius, with a 19-page vector hex PDF)
 - Anything above your per-call limit (default $0.25) is quoted first. Failed runs and 24-hour same-wallet repeats cost $0.00, and verified cache hits are at least 60% off
 
@@ -147,7 +147,7 @@ See where a business or product actually stands across Google, Maps, and AI answ
 
 | Module | Say something like | What it does |
 | --- | --- | --- |
-| [`legends-geogrid`](https://github.com/avalonreset/legends-geogrid) | "Where does my pizza shop rank on Google Maps across the city?" | Google Maps ranking grids, competitive studies and a 21-page strategy report in PDF and HTML |
+| [`legends-geogrid`](https://github.com/avalonreset/legends-geogrid) | "Where does my pizza shop rank on Google Maps across the city?" | Circular radial-hex Google Maps rank grids (30 ranks deep), 30-layer topography, storefront signage audits, interactive studio and vector-hex PDF/HTML strategy reports |
 | [`legends-dataforseo`](https://github.com/avalonreset/legends-dataforseo) | "Check our Google AI Mode visibility and keyword demand" | Google AI Mode, LLM Mentions, Search, Maps, Business Profile and keyword research, with saved offline evidence |
 | [`legends-jev`](https://github.com/avalonreset/legends-jev) | "Read the text on this storefront photo and verify the sign" | Optical recognition, storefront signage verification and advice on the next computer-use action |
 | [`legends-firecrawl`](https://github.com/avalonreset/legends-firecrawl) | "Turn this website and its PDF brochures into clean Markdown" | Web scraping, local PDF and document-to-Markdown parsing, interactive browser sessions, paper search and Alexandria data queries |
