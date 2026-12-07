@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "version": "1.0.88",
-  "router_version": "0.2.31",
+  "version": "1.0.89",
+  "router_version": "0.2.32",
   "modules": {
     "legends-empire": {
       "version": "0.4.4",
@@ -857,10 +857,10 @@
       "artifact_url": "https://github.com/avalonreset/legends-dataforseo/releases/download/v0.2.0/legends-dataforseo-0.2.0-bundle.tar.gz"
     },
     "legends-geogrid": {
-      "version": "0.3.3",
-      "commit": "888deef813c5ee6820a0994501ff0f597f6b095f",
+      "version": "0.3.4",
+      "commit": "f0a90c0a661ab6b88649b78a082a465a58e11198",
       "repo": "avalonreset/legends-geogrid",
-      "sha256": "5a52895ad01e0afed20d701257fad453fca701f844ff17c585ad91d932b9e7e1",
+      "sha256": "89550e66f4f91b08c46444886873b982661f879c4486dd79df5cc2aec0437e91",
       "purpose": "Google Maps circular honeycomb 30-deep competitive ranking studies, Winnability relief topography, Local Leaders territory audit, Campaigns planner, 3-pane Street View storefront signage studio, Strategy Room, 5-page vector-hex PDF briefings, 7-stage deterministic planner, and embeddable geogrid-viewer/v1 report viewer.",
       "keywords": [
         "maps",
@@ -958,7 +958,7 @@
         "linux",
         "macos"
       ],
-      "artifact_url": "https://github.com/avalonreset/legends-geogrid/releases/download/v0.3.3/legends-geogrid-0.3.3-bundle.tar.gz"
+      "artifact_url": "https://github.com/avalonreset/legends-geogrid/releases/download/v0.3.4/legends-geogrid-0.3.4-bundle.tar.gz"
     },
     "legends-firecrawl": {
       "version": "0.4.0",

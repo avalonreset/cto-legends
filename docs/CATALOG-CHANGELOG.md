@@ -5,6 +5,10 @@ is `cto_legends/catalog.json` on the router repo main branch; users adopt it
 with `cto-legends sync`. The `schema` field gates manager compatibility: a
 manager refuses a catalog with a newer schema and asks for a manager update.
 
+## 1.0.89 - 2026-12-07
+
+- Update `legends-geogrid` to 0.3.4 (`f0a90c0a661a`, release-tgz bundle SHA-256 `89550e66f4f91b08c46444886873b982661f879c4486dd79df5cc2aec0437e91`) with unified router skill pin and verified release checksums.
+
 ## 1.0.88 - 2026-12-04
 
 - Update `legends-ambient-intelligence` to 0.2.0 (`6dd040ddacdc`, release-tgz bundle SHA-256 `33717fcd363294de19e9cac2d66b3ee91ea2c8fe6d29a582698cb570b47a2235`) with unified router skill pin and verified release checksums.
