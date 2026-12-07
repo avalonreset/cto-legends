@@ -5,7 +5,7 @@ Single Source of Truth: E:\\cto-legends-public\\cto_legends\\catalog.json (modul
 
 Verifies zero drift across:
   1. avalonreset/avalonreset (render-cards.py MODULES + README.md card order)
-  2. cto-legends.com (home/index.tsx, module-specs-data.ts, server/module-specs.mjs,
+  2. cto-legends.com (home/home-below-fold.tsx, module-specs-data.ts, server/module-specs.mjs,
      cto-legends-tools.ts, server/agent-mcp.mjs)
   3. Empire telemetry & drift scripts (cto-legends-scoreboard.py, github-traffic-snapshot.py,
      cto-legends-rank-tracker.py, fleet-drift-sweep.py)
@@ -25,7 +25,7 @@ import sys
 from pathlib import Path
 
 DRIVE = Path("E:/") if Path("E:/cto-legends-public").is_dir() else Path("/mnt/e")
-CATALOG_PATH = DRIVE / "cto-legends-public" / "cto_legends" / "catalog.json"
+CATALOG_PATH = Path(__file__).resolve().parent.parent / "cto_legends" / "catalog.json"
 AVALON_DIR = DRIVE / "avalonreset"
 SITE_DIR = DRIVE / "cto-legends-website"
 EMPIRE_SCRIPTS = DRIVE / "empire" / "scripts"
@@ -99,7 +99,7 @@ def _load_py_attr(path: Path, attr: str):
     return getattr(mod, attr)
 
 
-def run_checks(glitchy_ref: str = "origin/main") -> list[dict]:
+def run_checks(glitchy_ref: str = "origin/main", site_dir: Path = SITE_DIR) -> list[dict]:
     results: list[dict] = []
     cat = json.loads(CATALOG_PATH.read_text(encoding="utf-8"))
     canonical = list(cat["modules"].keys())
@@ -121,16 +121,16 @@ def run_checks(glitchy_ref: str = "origin/main") -> list[dict]:
     results.append(_check_order("avalonreset/README.md rendered cards", rm_ids, canonical))
 
     # 3. cto-legends-website surfaces
-    home_text = (SITE_DIR / "src/features/home/index.tsx").read_text(encoding="utf-8")
+    home_text = (site_dir / "src/features/home/home-below-fold.tsx").read_text(encoding="utf-8")
     results.append(
         _check_order(
-            "cto-legends.com home/index.tsx moduleGridSpecs",
-            _extract_js_array_ids(home_text, r"const moduleGridSpecs:[\s\S]*?=\s*\["),
+            "cto-legends.com home/home-below-fold.tsx MODULE_GRID_SPECS",
+            _extract_js_array_ids(home_text, r"const MODULE_GRID_SPECS:[\s\S]*?=\s*\["),
             canonical,
         )
     )
 
-    msd_text = (SITE_DIR / "src/features/modules/module-specs-data.ts").read_text(encoding="utf-8")
+    msd_text = (site_dir / "src/features/modules/module-specs-data.ts").read_text(encoding="utf-8")
     results.append(
         _check_order(
             "cto-legends.com module-specs-data.ts MODULE_SPECS",
@@ -139,7 +139,7 @@ def run_checks(glitchy_ref: str = "origin/main") -> list[dict]:
         )
     )
 
-    mjs_text = (SITE_DIR / "server/module-specs.mjs").read_text(encoding="utf-8")
+    mjs_text = (site_dir / "server/module-specs.mjs").read_text(encoding="utf-8")
     results.append(
         _check_order(
             "cto-legends.com server/module-specs.mjs moduleSpecsList",
@@ -148,7 +148,7 @@ def run_checks(glitchy_ref: str = "origin/main") -> list[dict]:
         )
     )
 
-    tools_text = (SITE_DIR / "src/features/agent-access/tools/cto-legends-tools.ts").read_text(encoding="utf-8")
+    tools_text = (site_dir / "src/features/agent-access/tools/cto-legends-tools.ts").read_text(encoding="utf-8")
     results.append(
         _check_order(
             "cto-legends.com cto-legends-tools.ts CTO_LEGENDS_MODULES",
@@ -159,7 +159,7 @@ def run_checks(glitchy_ref: str = "origin/main") -> list[dict]:
         )
     )
 
-    mcp_text = (SITE_DIR / "server/agent-mcp.mjs").read_text(encoding="utf-8")
+    mcp_text = (site_dir / "server/agent-mcp.mjs").read_text(encoding="utf-8")
     results.append(
         _check_order(
             "cto-legends.com server/agent-mcp.mjs CTO_LEGENDS_MODULES",
@@ -237,9 +237,10 @@ def main(argv: list[str] | None = None) -> int:
     ap = argparse.ArgumentParser(description="Verify canonical module order and progress-tracker parity across the CTO Legends ecosystem.")
     ap.add_argument("--json", action="store_true", help="Emit JSON output")
     ap.add_argument("--glitchy-ref", default="origin/main", help="Git ref in E:\\glitchy-glitch-website to audit (default: origin/main)")
+    ap.add_argument("--site-dir", type=Path, default=SITE_DIR, help="Path to cto-legends-website checkout to audit")
     args = ap.parse_args(argv)
 
-    results = run_checks(glitchy_ref=args.glitchy_ref)
+    results = run_checks(glitchy_ref=args.glitchy_ref, site_dir=args.site_dir)
     failed = [r for r in results if not r["ok"]]
 
     if args.json:

@@ -7,7 +7,7 @@ manager refuses a catalog with a newer schema and asks for a manager update.
 
 ## 1.0.89 - 2026-12-07
 
-- Update `legends-geogrid` to 0.3.4 (`f0a90c0a661a`, release-tgz bundle SHA-256 `89550e66f4f91b08c46444886873b982661f879c4486dd79df5cc2aec0437e91`) with unified router skill pin and verified release checksums.
+- Update `legends-geogrid` to 0.3.4 (`f0a90c0a661a`, release-tgz bundle SHA-256 `89550e66f4f91b08c46444886873b982661f879c4486dd79df5cc2aec0437e91`): Firecrawl `/v2/scrape` migration with dict guards and post-redirect URL validation ahead of the 2026-12-10 Firecrawl v1 sunset, antimeridian longitude wrapping across all five grid generators, `1..30` rank bounds, OWASP CSV formula neutralization, `allow_nan=False` and clean exit-2 CLI errors, dense 30-step vs sparse strategy report legends, launch film poster link, and `$8` Gambit starter pack copy.
 
 ## 1.0.88 - 2026-12-04
 
