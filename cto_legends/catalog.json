@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "version": "1.0.89",
-  "router_version": "0.2.32",
+  "version": "1.0.90",
+  "router_version": "0.2.33",
   "modules": {
     "legends-empire": {
       "version": "0.4.4",
@@ -961,10 +961,10 @@
       "artifact_url": "https://github.com/avalonreset/legends-geogrid/releases/download/v0.3.4/legends-geogrid-0.3.4-bundle.tar.gz"
     },
     "legends-firecrawl": {
-      "version": "0.4.0",
-      "commit": "691b3b483a6c567305cbddd580bc5f9dd301d818",
+      "version": "0.4.1",
+      "commit": "2e15d5e93b63bc5c5fcfd581ef76bf5274312447",
       "repo": "avalonreset/legends-firecrawl",
-      "sha256": "6123d08239b07d52032d9a204c69a164620f093eacde057e0394bce004a9ba35",
+      "sha256": "24ff7e166c95b9240b1b4e95de21ffbcc5a864afa051749af8c101233148dfcc",
       "purpose": "15-route Firecrawl v2 web operations (scrape, crawl, map, search, developer, research, parse, agent, interact, monitor, search-feedback), allowlisted website_name SERP target resolution, fail-closed scrape-serp verified-SERP guard, and Alexandria queries with complete saved offline evidence, integrity verification, and explicit reuse checks.",
       "keywords": [
         "firecrawl",
@@ -1048,7 +1048,7 @@
         "macos"
       ],
       "readiness": "doctor",
-      "artifact_url": "https://github.com/avalonreset/legends-firecrawl/releases/download/v0.4.0/legends-firecrawl-0.4.0-bundle.tar.gz"
+      "artifact_url": "https://github.com/avalonreset/legends-firecrawl/releases/download/v0.4.1/legends-firecrawl-0.4.1-bundle.tar.gz"
     },
     "legends-grant": {
       "version": "0.4.0",

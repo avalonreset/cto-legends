@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.2.33 - 2026-12-09
+
+- Ship bundled catalog `1.0.90` updating `legends-firecrawl` to `0.4.1` (`2e15d5e93b63`, `/v2/search` include/exclude domain, `tbs` recency, category and highlights filters with the retired `github` category rewritten to `developer`, Ultra Search answer surcharges counted in the usage ledger, a loopback-only `--local-engine` for Firecrawl Local that never forwards the cloud key, and the `firecrawl-mcp 3.43.0` tool snapshot).
+
 ## 0.2.32 - 2026-12-07
 
 - Ship bundled catalog `1.0.89` updating `legends-geogrid` to `0.3.4` (`f0a90c0a661a`, Firecrawl `/v2/scrape` migration with dict guards and post-redirect URL validation ahead of the 2026-12-10 Firecrawl v1 sunset, antimeridian longitude wrapping across all five grid generators, `1..30` rank bounds, OWASP CSV formula neutralization, `allow_nan=False` and clean exit-2 CLI errors, dense 30-step vs sparse strategy report legends, YouTube launch film poster link, and `$8` Gambit starter pack copy).

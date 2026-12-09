@@ -5,6 +5,10 @@ is `cto_legends/catalog.json` on the router repo main branch; users adopt it
 with `cto-legends sync`. The `schema` field gates manager compatibility: a
 manager refuses a catalog with a newer schema and asks for a manager update.
 
+## 1.0.90 - 2026-12-09
+
+- Update `legends-firecrawl` to 0.4.1 (`2e15d5e93b63`, release-tgz bundle SHA-256 `24ff7e166c95b9240b1b4e95de21ffbcc5a864afa051749af8c101233148dfcc`): `/v2/search` include/exclude domain, `tbs` recency, category and highlights filters (retired `github` category rewritten to `developer`), Ultra Search answer surcharges in the usage ledger, loopback-only `--local-engine` for Firecrawl Local that never forwards the cloud key, and the `firecrawl-mcp 3.43.0` tool snapshot.
+
 ## 1.0.89 - 2026-12-07
 
 - Update `legends-geogrid` to 0.3.4 (`f0a90c0a661a`, release-tgz bundle SHA-256 `89550e66f4f91b08c46444886873b982661f879c4486dd79df5cc2aec0437e91`): Firecrawl `/v2/scrape` migration with dict guards and post-redirect URL validation ahead of the 2026-12-10 Firecrawl v1 sunset, antimeridian longitude wrapping across all five grid generators, `1..30` rank bounds, OWASP CSV formula neutralization, `allow_nan=False` and clean exit-2 CLI errors, dense 30-step vs sparse strategy report legends, launch film poster link, and `$8` Gambit starter pack copy.
