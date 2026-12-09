@@ -5,6 +5,10 @@ is `cto_legends/catalog.json` on the router repo main branch; users adopt it
 with `cto-legends sync`. The `schema` field gates manager compatibility: a
 manager refuses a catalog with a newer schema and asks for a manager update.
 
+## 1.0.91 - 2026-12-09
+
+- Update `legends-astro` to 0.4.1 (`255136e81270`, release-tgz bundle SHA-256 `841deffb423e60375ef057eac9f1eb29a634f5b7cad9f9429c976778fad8521a`): WordPress import data-loss fixes: WXR 1.1 drafts stay drafts, Plain-permalink sites no longer collapse onto `/` with deterministic route-collision resolution, Yoast / Rank Math / AIOSEO title templates expanded offline, HTML entities decoded in meta and titles, ISO `pubDate` kept by `ingest` and the editorial scaffold, no slash-only `_redirects` self-loops, and hardened slugs and IDs.
+
 ## 1.0.90 - 2026-12-09
 
 - Update `legends-firecrawl` to 0.4.1 (`2e15d5e93b63`, release-tgz bundle SHA-256 `24ff7e166c95b9240b1b4e95de21ffbcc5a864afa051749af8c101233148dfcc`): `/v2/search` include/exclude domain, `tbs` recency, category and highlights filters (retired `github` category rewritten to `developer`), Ultra Search answer surcharges in the usage ledger, loopback-only `--local-engine` for Firecrawl Local that never forwards the cloud key, and the `firecrawl-mcp 3.43.0` tool snapshot.

@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.2.34 - 2026-12-09
+
+- Ship bundled catalog `1.0.91` updating `legends-astro` to `0.4.1` (`255136e81270`, WordPress import data-loss fixes: WXR 1.1 drafts stay drafts, Plain-permalink sites no longer collapse onto `/` with deterministic route-collision resolution, Yoast / Rank Math / AIOSEO title templates expanded offline, HTML entities decoded in meta and titles, ISO `pubDate` kept by `ingest` and the editorial scaffold, no slash-only `_redirects` self-loops, and hardened slugs and IDs).
+
 ## 0.2.33 - 2026-12-09
 
 - Ship bundled catalog `1.0.90` updating `legends-firecrawl` to `0.4.1` (`2e15d5e93b63`, `/v2/search` include/exclude domain, `tbs` recency, category and highlights filters with the retired `github` category rewritten to `developer`, Ultra Search answer surcharges counted in the usage ledger, a loopback-only `--local-engine` for Firecrawl Local that never forwards the cloud key, and the `firecrawl-mcp 3.43.0` tool snapshot).
