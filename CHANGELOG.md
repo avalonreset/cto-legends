@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.2.35 - 2026-12-09
+
+- Ship bundled catalog `1.0.92` updating `legends-capcut` to `0.1.2` (`92c982ad3ae1`, `validate_draft` reports a corrupt `draft_meta_info.json` and non-numeric `tm_duration` instead of crashing, and `doctor --user-data` plus effect name harvest honor the supplied CapCut user-data path) and `legends-seedance` to `0.1.1` (`7968d647f7f5`, peer legal and hygiene files with an accurate privacy statement for the optional SAM 2.1 mode, an offline release gate, pinned CLI contract and routes, a hermetic test tier, and the `[sam2]` extra raised to `transformers>=4.56`).
+
 ## 0.2.34 - 2026-12-09
 
 - Ship bundled catalog `1.0.91` updating `legends-astro` to `0.4.1` (`255136e81270`, WordPress import data-loss fixes: WXR 1.1 drafts stay drafts, Plain-permalink sites no longer collapse onto `/` with deterministic route-collision resolution, Yoast / Rank Math / AIOSEO title templates expanded offline, HTML entities decoded in meta and titles, ISO `pubDate` kept by `ingest` and the editorial scaffold, no slash-only `_redirects` self-loops, and hardened slugs and IDs).

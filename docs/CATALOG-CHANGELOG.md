@@ -5,6 +5,11 @@ is `cto_legends/catalog.json` on the router repo main branch; users adopt it
 with `cto-legends sync`. The `schema` field gates manager compatibility: a
 manager refuses a catalog with a newer schema and asks for a manager update.
 
+## 1.0.92 - 2026-12-09
+
+- Update `legends-capcut` to 0.1.2 (`92c982ad3ae1`, release-tgz bundle SHA-256 `7570c9d6e479e8f4f6d37faf868749935839189bc0c0c0c9dfd0a90becd27d34`) with unified router skill pin and verified release checksums.
+- Update `legends-seedance` to 0.1.1 (`7968d647f7f5`, release-tgz bundle SHA-256 `2e0ee0758bdec35cf35888ea64562249f7654d31fd10288b5797445b897c1c64`) with unified router skill pin and verified release checksums.
+
 ## 1.0.91 - 2026-12-09
 
 - Update `legends-astro` to 0.4.1 (`255136e81270`, release-tgz bundle SHA-256 `841deffb423e60375ef057eac9f1eb29a634f5b7cad9f9429c976778fad8521a`): WordPress import data-loss fixes: WXR 1.1 drafts stay drafts, Plain-permalink sites no longer collapse onto `/` with deterministic route-collision resolution, Yoast / Rank Math / AIOSEO title templates expanded offline, HTML entities decoded in meta and titles, ISO `pubDate` kept by `ingest` and the editorial scaffold, no slash-only `_redirects` self-loops, and hardened slugs and IDs.

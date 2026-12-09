@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "version": "1.0.91",
-  "router_version": "0.2.34",
+  "version": "1.0.92",
+  "router_version": "0.2.35",
   "modules": {
     "legends-empire": {
       "version": "0.4.4",
@@ -1372,10 +1372,10 @@
       "artifact_url": "https://github.com/avalonreset/legends-obs/releases/download/v0.1.7/legends-obs-0.1.7-bundle.tar.gz"
     },
     "legends-seedance": {
-      "version": "0.1.0",
-      "commit": "3ec89d633da1ca13857c69394a762a839157ec98",
+      "version": "0.1.1",
+      "commit": "7968d647f7f576c044ed8f1f7f7e9612b5b4be27",
       "repo": "avalonreset/legends-seedance",
-      "sha256": "988370df0ed0fdf19f0f0087e26031521f5d90c34a8713591748420704edd244",
+      "sha256": "2e0ee0758bdec35cf35888ea64562249f7654d31fd10288b5797445b897c1c64",
       "purpose": "Local prep, prompt linting, masking, plate compositing and exact frame finishing for ByteDance Seedance 2.0 and 2.5 video edits.",
       "keywords": [
         "seedance",
@@ -1464,13 +1464,13 @@
         "source": "release-tgz"
       },
       "readiness": "doctor",
-      "artifact_url": "https://github.com/avalonreset/legends-seedance/releases/download/v0.1.0/legends-seedance-0.1.0-bundle.tar.gz"
+      "artifact_url": "https://github.com/avalonreset/legends-seedance/releases/download/v0.1.1/legends-seedance-0.1.1-bundle.tar.gz"
     },
     "legends-capcut": {
-      "version": "0.1.1",
-      "commit": "29c8a28b99a86b0bc06bbbb9e02808bdd781db43",
+      "version": "0.1.2",
+      "commit": "92c982ad3ae191d18457aaa184a79a47c83cbcc8",
       "repo": "avalonreset/legends-capcut",
-      "sha256": "0a9b248aeb1211d9645f14172c11f91adfa3c440e999b9ce07f11e9ff5779b6a",
+      "sha256": "7570c9d6e479e8f4f6d37faf868749935839189bc0c0c0c9dfd0a90becd27d34",
       "purpose": "Agent-native CapCut Desktop editing: a bidirectional draft compiler and reader, strict validator, surgical single-scene patcher, perpetual six-frame storyboards, reveal-aware readability and overstay critic, beat sync, local effect and keymap discovery, optional Windows GUI playback watch, and a matching CLI and stdio MCP server.",
       "keywords": [
         "capcut",
@@ -1571,7 +1571,7 @@
         "macos"
       ],
       "readiness": "doctor",
-      "artifact_url": "https://github.com/avalonreset/legends-capcut/releases/download/v0.1.1/legends-capcut-0.1.1-bundle.tar.gz"
+      "artifact_url": "https://github.com/avalonreset/legends-capcut/releases/download/v0.1.2/legends-capcut-0.1.2-bundle.tar.gz"
     },
     "legends-captions": {
       "version": "0.2.0",
