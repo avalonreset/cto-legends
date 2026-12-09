@@ -10,11 +10,11 @@ sovereign business infrastructure & operational ontology
 [![1 router skill](https://img.shields.io/badge/setup-1_router_skill-ff0000?style=flat-square&labelColor=000000)](#why-a-curated-stack-beats-a-pile-of-claude-skills-and-codex-skills)
 [![CTO Legends MCP connector](https://glama.ai/mcp/connectors/com.cto-legends/cto-legends/badges/score.svg)](https://glama.ai/mcp/connectors/com.cto-legends/cto-legends)
 
-For decades, computers forced human beings to think like machines. You hunted for packages, memorized flags, and typed system commands into a terminal. Coding agents were supposed to end that, yet most agent skills setups quietly turn you back into the computer's assistant.
+`cto-legends` is one small skill for your coding agent, with a local CLI behind it. You say the job in plain english. Your agent finds the right module in a curated stack of open-source tools, reads that one module's playbook, and shows you the plan before anything changes.
 
-**The human is the controller. The agents do the operating. Stop being your computer's assistant.**
+**The human is the controller. The agents do the operating.**
 
-Your coding agent registers one small skill, once. From that moment on, you state what you want in plain english the way you would brief a sharp colleague across the desk, and your agent reaches into a curated stack of open-source modules, loads the right playbook on demand, and brings you a plan to approve.
+For decades, computers made people think like machines. You hunted for packages, memorized flags, and typed system commands into a terminal. Coding agents were supposed to end that, yet most agent skills setups put you right back on those chores. Here your agent registers one skill, once, and you brief it the way you would brief a sharp colleague across the desk.
 
 <p align="center"><img src="assets/cards/r4/slot-1-agent-handoff.svg" width="100%" alt="Agent handoff: paste this into Claude Code, Codex, or any coding agent and it does the setup"></p>
 
@@ -32,7 +32,7 @@ job in plain english, find the right module and show me the plan before making c
 
 ## Agent skills in plain english
 
-Nobody who uses this describes it to a friend as a router or a CLI manager. They say: you tell your coding agent what you want in normal words, and it already knows which tools to combine to get the job done.
+Underneath, this is a router and a CLI manager. You never have to treat it like one. You tell your coding agent what you want in normal words, and it already knows which tools to combine to get the job done.
 
 Months of building with coding agents every day taught this project one plain lesson: momentum dies the minute you stop thinking about your business or your build to hunt for a CLI flag, an environment variable, or a package name. The best sessions feel like a conversation across a desk. You state the outcome, and the stack assembles itself behind the scenes.
 
@@ -78,9 +78,43 @@ When you speak in plain english and let your coding agent drive, you only need o
 
 Traditional quick starts were written for an era when a human read the command before pressing Enter. Now your coding agent is the one typing. Left unchecked, an agent acts at machine speed without pausing to wonder what a random install script is about to do to your global Python environment or your live accounts.
 
-`cto-legends` turns that habit around at the system level. Every action that can write to your disk or install a module prints its plan first and waits for confirmation. When you say go, the download is verified against a cryptographic SHA-256 digest, unpacked into its own isolated environment so dependencies never collide with your project, and backed by your previous working version for instant rollback.
+`cto-legends` builds that pause into the tool. Every command that installs, updates, or rewrites your agent setup prints its plan and changes nothing until it is run again with `--apply`. When you say go, the download is checked against the SHA-256 digest pinned in the catalog and unpacked into its own isolated environment, so dependencies never collide with your project. On an update, the previous working version stays on disk, and one rollback command switches back to it.
 
-Routing a question never triggers a hidden download, and installing a module never burns a paid API credit. You get the ease of speaking to a colleague, backed by the discipline of a systems engineer.
+Routing a question never installs anything, and installing a module never spends a paid API credit.
+
+You can check both halves yourself. Routing returns candidates and the signal each one matched on:
+
+```sh
+cto-legends route "where does my pizza shop rank on google maps across the city"
+```
+
+```json
+{
+  "matches": [
+    { "id": "legends-geogrid", "score": 10, "matched_signals": ["google maps"], "handoff": "cto-legends handoff legends-geogrid" },
+    { "id": "legends-dataforseo", "score": 1, "matched_signals": [], "handoff": "cto-legends handoff legends-dataforseo" }
+  ],
+  "total_matches": 2,
+  "decision": "candidate"
+}
+```
+
+Installing without `--apply` names the pinned release it would fetch and writes nothing to disk:
+
+```sh
+cto-legends install legends-geogrid
+```
+
+```json
+{
+  "preview": true,
+  "changes": [
+    { "id": "legends-geogrid", "version": "0.3.4", "action": "install", "commit": "f0a90c0a661ab6b88649b78a082a465a58e11198", "dependencies": { "legends-dataforseo": "0.1.11" } }
+  ]
+}
+```
+
+Both outputs come from router 0.2.32 on a fresh home folder, with the long `purpose`, `scope` and `hint` text trimmed. Versions and commits move as the catalog updates.
 
 ---
 
@@ -286,7 +320,7 @@ Global options: `--home <path>` moves the managed home folder, and `--version` p
 - **Refused paths.** Managed paths reject symlinks, Windows junctions and reparse points.
 - **Requirements.** Python 3.11 or newer. Running `cto-legends doctor` also checks whether optional host binaries (`node`, `pnpm` and `gh`) are available on your `PATH`.
 - **More hosts.** Beyond the nine main presets, `agent-setup` also accepts `antigravity` (alias `agy`), `cursor`, `windsurf` and `aider`, plus the aliases `metamuse`, `qwen-code`, `zai` and `zcode`.
-- **Old names still work.** Twelve earlier module names resolve automatically as aliases in the router catalog.
+- **Old names still work.** Earlier module names, such as `legends-yt-dlp` and the older `-kit` names, resolve automatically as aliases in the router catalog.
 - **Licenses.** `cto-legends` is [MIT](LICENSE). Every module is MIT except `legends-stable-audio-3` (Apache-2.0) and `legends-hyperyap` (AGPL-3.0), and the optional OBS cursor overlay extra is GPL-2.0-or-later, all documented in [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md) beside [NOTICE](NOTICE).
 - **Deeper docs.** [Architecture](docs/ARCHITECTURE.md), [capability discovery](docs/CAPABILITY-DISCOVERY.md), [agent hosts](docs/AGENT-HOSTS.md), [startup](docs/STARTUP.md), [research workflow](docs/RESEARCH-WORKFLOW.md), [Home adapter](docs/HOME-ADAPTER.md), [contributing](CONTRIBUTING.md) and [security](SECURITY.md).
 
@@ -303,9 +337,9 @@ python -m twine check dist/*
 
 ## Start here
 
-Paste the [agent handoff block](#cto-legends-agent-skills-that-let-you-speak-in-plain-english-across-a-curated-stack) at the top of this page into your coding agent, let it wire the router skill, and speak your first sentence. One install opens the door to every module in the stack, and agent skills never have to pile up in your folders again.
+Paste the [agent handoff block](#cto-legends-agent-skills-that-let-you-speak-in-plain-english-across-a-curated-stack) at the top of this page into your coding agent, let it wire the router skill, and speak your first sentence. One install opens the door to every module in the stack, and agent skills never have to pile up in your folders again. If it earns a place in your setup, star this repo or [the whole collection](https://github.com/stars/avalonreset/lists/cto-legends).
 
-Running a company and not a terminal? Founders and operators who want this way of working applied directly to their own business stack have one route: message Avalon Reset at [cto-legends.com/dm](https://cto-legends.com/dm) or start with a 48-hour diagnostic at [cto-legends.com/home#home-offer](https://cto-legends.com/home#home-offer). The desk is async, so the conversation starts the moment you write and nobody forces you onto a sales call.
+Running a business and not a terminal? Message Benjamin at [cto-legends.com/dm](https://cto-legends.com/dm) by text or voice note. It is free, and it goes straight to his desk. If you already know you want your own stack looked at, the $1,024 business intelligence plan is a written diagnosis with the evidence behind every call, plus a 10-15 minute recorded walkthrough of what to cut, fix and automate first, within 48 hours of getting your details. It is on [cto-legends.com/home#home-offer](https://cto-legends.com/home#home-offer).
 
 <p align="center"><a href="https://cto-legends.com/dm"><img src="assets/cards/r4/slot-7-message-avalon-reset.svg" width="100%" alt="Want this way of working applied to your own stack? Message Avalon Reset at cto-legends.com/dm"></a></p>
 
