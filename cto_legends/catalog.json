@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "version": "1.0.90",
-  "router_version": "0.2.33",
+  "version": "1.0.91",
+  "router_version": "0.2.34",
   "modules": {
     "legends-empire": {
       "version": "0.4.4",
@@ -462,10 +462,10 @@
         },
         "source": "release-tgz"
       },
-      "commit": "89d6ab54ea3794122fba70aa6ea93b327543a036",
-      "sha256": "7f445bd9ff983184b0341f6acfa61e0ee26a8df198fb6726df461601f2414c28",
+      "commit": "255136e812704b08138ba3db76bd26085db3ae51",
+      "sha256": "841deffb423e60375ef057eac9f1eb29a634f5b7cad9f9429c976778fad8521a",
       "license": "MIT",
-      "version": "0.4.0",
+      "version": "0.4.1",
       "discovery": {
         "instructions": [
           "README.md",
@@ -536,7 +536,7 @@
       "scope": "Portable Python and Node CLI for Astro v7 readiness, Day-1 greenfield agency starter (init, scaffold --mode starter), multi-framework repository auditing (Next.js, Nuxt, Gatsby, Vite/CRA, Docusaurus, Hugo, Jekyll, Eleventy, SvelteKit), live HTTP/Firecrawl capture, two-pass asset localization (vendor-assets), preview-first clone/editorial/starter scaffolding (scaffold/ingest), Day-2 article publishing and safe updating (post), post-build dist/ parity and regression manifest verification (verify-build --baseline/--write-manifest), Playwright Visual Digital Twin diffing (twin/twin-diff), pinned withastro/docs lookup, and attachable Empire knowledge pack.",
       "dependencies": {},
       "readiness": "doctor",
-      "artifact_url": "https://github.com/avalonreset/legends-astro/releases/download/v0.4.0/legends-astro-0.4.0-bundle.tar.gz"
+      "artifact_url": "https://github.com/avalonreset/legends-astro/releases/download/v0.4.1/legends-astro-0.4.1-bundle.tar.gz"
     },
     "legends-gohighlevel": {
       "purpose": "Dual-track GoHighLevel CLI for Track A sub-account and multi-location PIT operations (zero-friction profile verification, per-lane audits, full daily CRM/pipeline/appointment/inbox/submission/custom-object/social/commerce CRUD, Workflows v3, Voice/Conversation AI) and Track B agency backend governance (pure-API blank sub-account and Account/Admin user provisioning, Snapshots V2 batch cloning, workflow step X-ray, rebilling hold exclusion guards, 5-layer governance) with preview-first SHA-256 mutations, API readback, and a source-cited knowledge vault.",
