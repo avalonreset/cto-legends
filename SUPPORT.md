@@ -4,7 +4,7 @@
 
 Start with `README.md`, `docs/AGENT-SKILLS.md`, `docs/CAPABILITY-DISCOVERY.md`, `docs/AGENT-HOSTS.md`, and `docs/STARTUP.md`. Run `cto-legends doctor`, `cto-legends status`, and `cto-legends check-updates` to inspect your local manager state before opening an issue.
 
-For community discussion and access to the optional AI Marketing Hub Home system, visit [AI Marketing Hub Pro](https://www.skool.com/ai-marketing-hub-pro/about).
+Want the members-only modules? Join the [private membership](https://cto-legends.com/member-portal).
 
 ## Bug reports
 
