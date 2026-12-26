@@ -8,9 +8,9 @@ sovereign business infrastructure & operational ontology
 [![Python 3.11+](https://img.shields.io/badge/python-3.11%2B-ff0000?style=flat-square&labelColor=000000)](pyproject.toml)
 [![License: MIT](https://img.shields.io/badge/license-MIT-ff0000?style=flat-square&labelColor=000000)](LICENSE)
 [![1 router skill](https://img.shields.io/badge/setup-1_router_skill-ff0000?style=flat-square&labelColor=000000)](#why-a-curated-stack-beats-a-pile-of-claude-skills-and-codex-skills)
-[![CTO Legends MCP connector](https://glama.ai/mcp/connectors/com.cto-legends/cto-legends/badges/score.svg)](https://glama.ai/mcp/connectors/com.cto-legends/cto-legends)
+[![cto-legends MCP connector](https://glama.ai/mcp/connectors/com.cto-legends/cto-legends/badges/score.svg)](https://glama.ai/mcp/connectors/com.cto-legends/cto-legends)
 
-[![CTO Legends Router](https://img.shields.io/badge/cto--legends-module%20spec%20%26%20handoff-ff0000?style=flat-square&labelColor=000000)](https://cto-legends.com/modules/cto-legends) **Live router spec:** [cto-legends.com/modules/cto-legends](https://cto-legends.com/modules/cto-legends) | **Free AI grader:** [cto-legends.com/grade](https://cto-legends.com/grade) | **Free tools:** [cto-legends.com/tools](https://cto-legends.com/tools)
+[![cto-legends router](https://img.shields.io/badge/cto--legends-module%20spec%20%26%20handoff-ff0000?style=flat-square&labelColor=000000)](https://cto-legends.com/modules/cto-legends) **Live router spec:** [cto-legends.com/modules/cto-legends](https://cto-legends.com/modules/cto-legends) | **Free AI grader:** [cto-legends.com/grade](https://cto-legends.com/grade) | **Free tools:** [cto-legends.com/tools](https://cto-legends.com/tools)
 
 `cto-legends` is one small skill for your coding agent, with a local CLI behind it. You say the job in plain english. Your agent finds the right module in a curated stack of open-source tools, reads that one module's playbook, and shows you the plan before anything changes.
 
@@ -152,9 +152,9 @@ Any coding agent without native skill loading can read [cto_legends/SKILL.md](ct
 
 Want verified search, keyword demand, competitor teardowns, and local rank grids without setting up vendor accounts?
 
-CTO Legends stays 100% local, free, and MIT open source. That does not change.
+cto-legends stays 100% local, free, and MIT open source. That does not change.
 
-If you want pay-per-run audits without vendor accounts or subscriptions, [Legends Gambit](https://cto-legends.com/gambit) (**Legends Gambit: SEO MCP Server & Market Intelligence (by CTO Legends)**, open beta) is one optional MCP intelligence plug-in beside it:
+If you want pay-per-run audits without vendor accounts or subscriptions, [Legends Gambit](https://cto-legends.com/gambit) (**Legends Gambit: SEO MCP Server & Market Intelligence (by cto-legends)**, open beta) is one optional MCP intelligence plug-in beside it:
 
 - One Streamable HTTP endpoint (`https://gambit.cto-legends.com/mcp`) and one Bearer API key. Works in Claude Code, Cursor, Antigravity, Claude Desktop, and OpenCode (open read-only `initialize` and `tools/list` discovery)
 - Non-expiring prepaid wallet ($8 starter pack), zero vendor accounts, zero subscriptions
@@ -341,7 +341,7 @@ python -m twine check dist/*
 
 Paste the [agent handoff block](#cto-legends-agent-skills-that-let-you-speak-in-plain-english-across-a-curated-stack) at the top of this page into your coding agent, let it wire the router skill, and speak your first sentence. One install opens the door to every module in the stack, and agent skills never have to pile up in your folders again. If it earns a place in your setup, star this repo or [the whole collection](https://github.com/stars/avalonreset/lists/cto-legends).
 
-Running a business and not a terminal? Message Benjamin at [cto-legends.com/dm](https://cto-legends.com/dm) by text or voice note. It is free, and it goes straight to his desk. If you already know you want your own stack looked at, the $1,024 business intelligence plan is a written diagnosis with the evidence behind every call, plus a 10-15 minute recorded walkthrough of what to cut, fix and automate first, within 48 hours of getting your details. It is on [cto-legends.com/#home-offer](https://cto-legends.com/#home-offer).
+Running a business and not a terminal? Message Benjamin at [cto-legends.com/dm](https://cto-legends.com/dm) by text or voice note. It is free, and it goes straight to his desk. The desk is async, so the conversation starts the moment you write and nobody forces you onto a sales call.
 
 <p align="center"><a href="https://cto-legends.com/dm"><img src="assets/cards/r4/slot-7-message-avalon-reset.svg" width="100%" alt="Want this way of working applied to your own stack? Message Avalon Reset at cto-legends.com/dm"></a></p>
 
