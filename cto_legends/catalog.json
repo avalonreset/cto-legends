@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "version": "1.0.93",
-  "router_version": "0.2.36",
+  "version": "1.0.94",
+  "router_version": "0.2.37",
   "modules": {
     "legends-empire": {
       "version": "0.4.4",
@@ -694,10 +694,10 @@
         },
         "source": "release-tgz"
       },
-      "commit": "cab80e61c117d4c8ce65d28f9c37a4b65711a2bd",
-      "sha256": "8e9eac434d22840c070b5dc062d93a0da3893a3c0196c9845340f8a084521823",
+      "commit": "a9e91a8b60cfa77cac18ccccab84c38063c4910d",
+      "sha256": "77d28827d03b360ab604deb2d8eb7c4ae89314a2e63db0cb6ecab8cb34903492",
       "license": "MIT",
-      "version": "0.2.0",
+      "version": "0.2.1",
       "discovery": {
         "instructions": [
           "README.md",
@@ -752,7 +752,7 @@
       "scope": "Dependency-free Python 3.11+ CLI for Stripe .env price-ID governance, product catalog lint, preview-first price ladder sync, orphan-free B2B Hosted Invoicing, cent-exact Stripe Drag treasury reconciliation, subscription dunning and double-billing radar, constant-time webhook HMAC verification, Astro/Python server blueprints, and attachable Empire knowledge pack.",
       "dependencies": {},
       "readiness": "doctor",
-      "artifact_url": "https://github.com/avalonreset/legends-stripe/releases/download/v0.2.0/legends-stripe-0.2.0-bundle.tar.gz"
+      "artifact_url": "https://github.com/avalonreset/legends-stripe/releases/download/v0.2.1/legends-stripe-0.2.1-bundle.tar.gz"
     },
     "legends-dataforseo": {
       "version": "0.2.1",

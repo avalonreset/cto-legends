@@ -341,12 +341,12 @@
     },
     "legends-stripe": {
       "priority": "P0",
-      "last_audited": "2026-12-02",
+      "last_audited": "2026-12-26",
       "watches": [
         {
           "kind": "github_release",
           "target": "stripe/stripe-cli",
-          "baseline": "v1.55.17",
+          "baseline": "v1.57.0",
           "notes": "Stripe CLI releases"
         },
         {

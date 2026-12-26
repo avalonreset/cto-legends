@@ -5,6 +5,10 @@ is `cto_legends/catalog.json` on the router repo main branch; users adopt it
 with `cto-legends sync`. The `schema` field gates manager compatibility: a
 manager refuses a catalog with a newer schema and asks for a manager update.
 
+## 1.0.94 - 2026-12-26
+
+- Update `legends-stripe` to 0.2.1 (`a9e91a8b60cf`, release-tgz bundle SHA-256 `77d28827d03b360ab604deb2d8eb7c4ae89314a2e63db0cb6ecab8cb34903492`) with unified router skill pin and verified release checksums.
+
 ## 1.0.93 - 2026-12-26
 
 - Update `legends-a2ui` to 0.2.0 (`9655c1abf7dc`, release-tgz bundle SHA-256 `7952e868a63f44f202a37fe0bb419a20f49255b514d7ff1ee76569f9eb2b8854`) with unified router skill pin and verified release checksums.
