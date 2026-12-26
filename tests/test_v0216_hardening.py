@@ -921,8 +921,8 @@ class MiscHardeningTests(unittest.TestCase):
         alias_text = (root / "scripts" / "build_ctolegends_alias.py").read_text(encoding="utf-8")
         self.assertIn("cto-legends>={", alias_text)
         self.assertNotIn("cto-legends=={", alias_text)
-        self.assertIn('Homepage = "https://cto-legends.com/home"', alias_text)
-        self.assertIn('Documentation = "https://cto-legends.com/home"', alias_text)
+        self.assertIn('Homepage = "https://cto-legends.com/"', alias_text)
+        self.assertIn('Documentation = "https://cto-legends.com/"', alias_text)
 
         spec = importlib.util.spec_from_file_location("check_release", root / "scripts" / "check_release.py")
         mod = importlib.util.module_from_spec(spec)

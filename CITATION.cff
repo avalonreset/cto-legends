@@ -5,8 +5,8 @@ abstract: "Open-source single-skill router and ecosystem manager for agent skill
 authors:
   - family-names: "Samar"
     given-names: "Benjamin"
-version: 0.2.35
-date-released: "2026-12-09"
+version: 0.2.36
+date-released: "2026-12-26"
 license: MIT
 repository-code: "https://github.com/avalonreset/cto-legends"
 url: "https://cto-legends.com"

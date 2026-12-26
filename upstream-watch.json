@@ -1,11 +1,11 @@
 {
   "schema": 1,
-  "updated": "2026-12-02",
+  "updated": "2026-12-26",
   "policy": "Zero-cost read-only upstream version sentinel for all 24 public CTO Legends modules. Detects new vendor releases, CLI versions, SDK majors, and official MCP servers, writing a report to inbox and queuing Stage 1 Radar BL-* items for ops-stipend-filler when genuine drift appears.",
   "modules": {
     "legends-a2ui": {
       "priority": "P1",
-      "last_audited": "2026-12-02",
+      "last_audited": "2026-12-26",
       "watches": [
         {
           "kind": "github_release",
@@ -16,7 +16,7 @@
         {
           "kind": "npm",
           "target": "@a2ui/lit",
-          "baseline": "0.17.0",
+          "baseline": "0.17.3",
           "notes": "Official A2UI Lit renderer package"
         }
       ]
@@ -41,30 +41,30 @@
     },
     "legends-astro": {
       "priority": "P1",
-      "last_audited": "2026-12-02",
+      "last_audited": "2026-12-26",
       "watches": [
         {
           "kind": "npm",
           "target": "astro",
-          "baseline": "7.4.14",
+          "baseline": "7.5.3",
           "notes": "Astro framework major/minor releases"
         },
         {
           "kind": "npm",
           "target": "@astrojs/cloudflare",
-          "baseline": "14.4.10",
+          "baseline": "15.0.0",
           "notes": "Astro Cloudflare adapter"
         }
       ]
     },
     "legends-buzz": {
       "priority": "P1",
-      "last_audited": "2026-12-02",
+      "last_audited": "2026-12-26",
       "watches": [
         {
           "kind": "github_release",
           "target": "block/buzz-app",
-          "baseline": "v1.0.11",
+          "baseline": "v1.0.21",
           "notes": "Block Buzz 1.x CLI & desktop releases"
         },
         {
@@ -89,7 +89,7 @@
     },
     "legends-captions": {
       "priority": "P2",
-      "last_audited": "2026-12-02",
+      "last_audited": "2026-12-26",
       "watches": [
         {
           "kind": "pypi",
@@ -137,12 +137,12 @@
     },
     "legends-dataforseo": {
       "priority": "P0",
-      "last_audited": "2026-12-02",
+      "last_audited": "2026-12-26",
       "watches": [
         {
           "kind": "npm",
           "target": "dataforseo-mcp-server",
-          "baseline": "3.1.4",
+          "baseline": "3.1.6",
           "notes": "Official DataForSEO MCP server"
         }
       ]
@@ -161,18 +161,18 @@
     },
     "legends-firecrawl": {
       "priority": "P0",
-      "last_audited": "2026-12-02",
+      "last_audited": "2026-12-26",
       "watches": [
         {
           "kind": "npm",
           "target": "firecrawl-cli",
-          "baseline": "1.30.0",
+          "baseline": "1.32.0",
           "notes": "Firecrawl CLI floor and v2 route parity"
         },
         {
           "kind": "npm",
           "target": "firecrawl-mcp",
-          "baseline": "3.42.0",
+          "baseline": "3.47.0",
           "notes": "Official Firecrawl MCP tool catalog"
         },
         {
@@ -185,24 +185,24 @@
     },
     "legends-geogrid": {
       "priority": "P0",
-      "last_audited": "2026-12-02",
+      "last_audited": "2026-12-26",
       "watches": [
         {
           "kind": "npm",
           "target": "maplibre-gl",
-          "baseline": "6.20.0",
+          "baseline": "6.23.0",
           "notes": "MapLibre GL basemap renderer"
         }
       ]
     },
     "legends-github": {
       "priority": "P1",
-      "last_audited": "2026-12-02",
+      "last_audited": "2026-12-26",
       "watches": [
         {
           "kind": "github_release",
           "target": "cli/cli",
-          "baseline": "v2.106.0",
+          "baseline": "v2.108.0",
           "notes": "GitHub CLI (gh) releases"
         },
         {
@@ -227,7 +227,7 @@
     },
     "legends-grant": {
       "priority": "P1",
-      "last_audited": "2026-12-02",
+      "last_audited": "2026-12-26",
       "watches": [
         {
           "kind": "github_release",
@@ -244,7 +244,7 @@
         {
           "kind": "pypi",
           "target": "pypdf",
-          "baseline": "7.2.0",
+          "baseline": "7.4.2",
           "notes": "Optional PDF extraction dependency bound"
         }
       ]
@@ -269,7 +269,7 @@
     },
     "legends-hyperyap": {
       "priority": "P1",
-      "last_audited": "2026-12-02",
+      "last_audited": "2026-12-26",
       "watches": [
         {
           "kind": "github_release",
@@ -299,7 +299,7 @@
     },
     "legends-obs": {
       "priority": "P2",
-      "last_audited": "2026-12-02",
+      "last_audited": "2026-12-26",
       "watches": [
         {
           "kind": "github_release",
@@ -359,18 +359,18 @@
     },
     "legends-temporal": {
       "priority": "P0",
-      "last_audited": "2026-12-02",
+      "last_audited": "2026-12-26",
       "watches": [
         {
           "kind": "github_release",
           "target": "temporalio/temporal",
-          "baseline": "v1.32.2",
+          "baseline": "v1.32.4",
           "notes": "Temporal Server releases"
         },
         {
           "kind": "github_release",
           "target": "temporalio/ui",
-          "baseline": "v2.58.1",
+          "baseline": "v2.61.0",
           "notes": "Temporal Web UI releases"
         },
         {
@@ -388,25 +388,25 @@
         {
           "kind": "pypi",
           "target": "temporalio",
-          "baseline": "1.37.0",
+          "baseline": "1.38.0",
           "notes": "Temporal Python SDK (watch for 2.0 breaking changes)"
         }
       ]
     },
     "legends-youtube": {
       "priority": "P0",
-      "last_audited": "2026-12-02",
+      "last_audited": "2026-12-26",
       "watches": [
         {
           "kind": "github_release",
           "target": "yt-dlp/yt-dlp",
-          "baseline": "2026.11.23",
+          "baseline": "2026.12.12",
           "notes": "yt-dlp security & extractor releases"
         },
         {
           "kind": "pypi",
           "target": "yt-dlp-ejs",
-          "baseline": "0.8.0",
+          "baseline": "0.9.0",
           "notes": "yt-dlp JS challenge solver runtime"
         }
       ]

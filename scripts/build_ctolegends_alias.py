@@ -42,8 +42,8 @@ dependencies = ["cto-legends>={pkg_version}"]
 readme = "README.md"
 
 [project.urls]
-Homepage = "https://cto-legends.com/home"
-Documentation = "https://cto-legends.com/home"
+Homepage = "https://cto-legends.com/"
+Documentation = "https://cto-legends.com/"
 Repository = "https://github.com/avalonreset/cto-legends"
 Issues = "https://github.com/avalonreset/cto-legends/issues"
 

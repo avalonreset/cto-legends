@@ -5,6 +5,22 @@ is `cto_legends/catalog.json` on the router repo main branch; users adopt it
 with `cto-legends sync`. The `schema` field gates manager compatibility: a
 manager refuses a catalog with a newer schema and asks for a manager update.
 
+## 1.0.93 - 2026-12-26
+
+- Update `legends-a2ui` to 0.2.0 (`9655c1abf7dc`, release-tgz bundle SHA-256 `7952e868a63f44f202a37fe0bb419a20f49255b514d7ff1ee76569f9eb2b8854`) with unified router skill pin and verified release checksums.
+- Update `legends-astro` to 0.4.2 (`7ac1afe37a1f`, release-tgz bundle SHA-256 `99db0f66ec7b5b950841d3fe0cbb9e156c133c86cdc9221a7f8f6acf9181112b`) with unified router skill pin and verified release checksums.
+- Update `legends-buzz` to 0.3.0 (`d9b991f09c95`, release-tgz bundle SHA-256 `7015e1c8741747e3f0a6085052b71f2a104edfa0b5d185e829637c334986def1`) with unified router skill pin and verified release checksums.
+- Update `legends-captions` to 0.2.1 (`94656da1fad7`, release-tgz bundle SHA-256 `9079160ab04d9c5c237d21167a998953f80e0f1f4f44e2efa7b8148aa906bff3`) with unified router skill pin and verified release checksums.
+- Update `legends-dataforseo` to 0.2.1 (`7137603e6a60`, release-tgz bundle SHA-256 `37aeb9ff5fc56f7e3e5f2da9e370e03995f182fa9a8d02dee8d84b07f78ff2c5`) with unified router skill pin and verified release checksums.
+- Update `legends-firecrawl` to 0.4.2 (`e70669b128c6`, release-tgz bundle SHA-256 `b97fbc0a6311ee0627eab3e1ae8b1512a81f22199230b458cd14d63e23dd8063`) with unified router skill pin and verified release checksums.
+- Update `legends-geogrid` to 0.3.5 (`4842048f016b`, release-tgz bundle SHA-256 `c35936900f895e992baaa715483e94a26ffbc3d2b5ad7fa809f61acfa339c5a7`) with unified router skill pin and verified release checksums.
+- Update `legends-github` to 0.3.1 (`f564825328d9`, release-tgz bundle SHA-256 `4c9933976afdd048424db3281ac3572b6bff2280301f059dccff730301ab3d82`) with unified router skill pin and verified release checksums.
+- Update `legends-grant` to 0.4.1 (`d95e243cdddd`, release-tgz bundle SHA-256 `2ba5ecdd61dd152f4bca4d61252b417466ddb0fab7090bcf6af45f724efe04ac`) with unified router skill pin and verified release checksums.
+- Update `legends-hyperyap` to 0.2.1 (`9d9826ba28b8`, guided codeload-zip SHA-256 `8252a4399594fa59877ed3b1e09e20848b918020da2011978c40d08099865d72`) with unified router skill pin and verified release checksums.
+- Update `legends-obs` to 0.1.8 (`ddfcc473c051`, release-tgz bundle SHA-256 `6a59992b45841d4d3678b331a897b23d80c7028411a917a2d2ad565e32abb53b`) with unified router skill pin and verified release checksums.
+- Update `legends-temporal` to 0.2.1 (`641fd3150876`, release-tgz bundle SHA-256 `028d9fed08a8088e10b0194d867593891172e2c4968b874062f24559fc8139d0`) with unified router skill pin and verified release checksums.
+- Update `legends-youtube` to 0.3.1 (`6a6e971c19b5`, release-tgz bundle SHA-256 `136819d3c8bfbe8f2fea36c8dfb5220911da9669185a096d9c30c4c39f31157c`) with unified router skill pin and verified release checksums.
+
 ## 1.0.92 - 2026-12-09
 
 - Update `legends-capcut` to 0.1.2 (`92c982ad3ae1`, release-tgz bundle SHA-256 `7570c9d6e479e8f4f6d37faf868749935839189bc0c0c0c9dfd0a90becd27d34`) with unified router skill pin and verified release checksums.
