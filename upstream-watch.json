@@ -323,7 +323,7 @@
     },
     "legends-stable-audio-3": {
       "priority": "P2",
-      "last_audited": "2026-12-02",
+      "last_audited": "2026-12-26",
       "watches": [
         {
           "kind": "pypi",

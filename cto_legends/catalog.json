@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "version": "1.0.94",
-  "router_version": "0.2.37",
+  "version": "1.0.95",
+  "router_version": "0.2.38",
   "modules": {
     "legends-empire": {
       "version": "0.4.4",
@@ -1666,9 +1666,9 @@
       "artifact_url": "https://github.com/avalonreset/legends-captions/releases/download/v0.2.1/legends-captions-0.2.1-bundle.tar.gz"
     },
     "legends-stable-audio-3": {
-      "version": "0.2.0",
+      "version": "0.2.1",
       "repo": "avalonreset/legends-stable-audio-3",
-      "commit": "8a2141123620184aa294519261181256d3a54eb1",
+      "commit": "ec3dbc6acd34e0e467fa3910121f5afa47ed4750",
       "purpose": "Create instrumental music, sound effects, and continuous mixes.",
       "keywords": [
         "music",
@@ -1688,7 +1688,7 @@
         "macos",
         "linux"
       ],
-      "sha256": "5354eb4fc701ed17f48373c9d08ec6969dd333bc1f6716f031e5f0d4cfbb31ad",
+      "sha256": "074266d6bc25326f2db61786a87f86c18c3967792016477b191a40f77874f6c7",
       "discovery": {
         "signals": [
           "make music",
@@ -1750,7 +1750,7 @@
         },
         "source": "release-tgz"
       },
-      "artifact_url": "https://github.com/avalonreset/legends-stable-audio-3/releases/download/v0.2.0/legends-stable-audio-3-0.2.0-bundle.tar.gz"
+      "artifact_url": "https://github.com/avalonreset/legends-stable-audio-3/releases/download/v0.2.1/legends-stable-audio-3-0.2.1-bundle.tar.gz"
     },
     "legends-hyperyap": {
       "version": "0.2.1",

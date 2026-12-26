@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.2.38 - 2026-12-26
+
+- Ship bundled catalog `1.0.95` updating `legends-stable-audio-3` to `0.2.1` (`ec3dbc6acd34`, default local instrumental `cfg_scale=2.0` so `NEGATIVE_PROMPT_INSTRUMENTAL` actively fires instead of bypassing at `1.0`, explicit `--cfg-scale 1.0` override support with `stderr` bypass warning, expanded vocal/choir/chant/riser-blocking negative prompt, removal of the vocal-like synth texture from `trip-hop-trance`, and `filelock` `4.3.0` lockfile parity).
+- Advance `upstream-watch.json` audit date for `legends-stable-audio-3` (`last_audited: 2026-12-26`, `diffusers 0.43.0`, `soundfile 0.14.0`).
+
 ## 0.2.37 - 2026-12-26
 
 - Ship bundled catalog `1.0.94` updating `legends-stripe` to `0.2.1` (`a9e91a8b60cf`, tested default `Stripe-Version` `2026-12-16.endive`, Stripe CLI `1.57.0` baseline, hardened `python-webhook`/`astro-webhook`/`astro-b2b-invoice`/`astro-checkout` blueprints, `env-audit` secret scrubbing and cross-source mode parity checks, 24-hour idempotency cache protections on `checkout-canary`/`product-upsert`/`webhook-upsert`, treasury `refund_failure` netting and Markdown deduction parity, `json_valid` + money-guard webhook checks, and PR #1 catalog price drift and dispute reversal netting fixes, with Stripe Tax strictly OFF).
