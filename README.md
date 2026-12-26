@@ -10,6 +10,8 @@ sovereign business infrastructure & operational ontology
 [![1 router skill](https://img.shields.io/badge/setup-1_router_skill-ff0000?style=flat-square&labelColor=000000)](#why-a-curated-stack-beats-a-pile-of-claude-skills-and-codex-skills)
 [![CTO Legends MCP connector](https://glama.ai/mcp/connectors/com.cto-legends/cto-legends/badges/score.svg)](https://glama.ai/mcp/connectors/com.cto-legends/cto-legends)
 
+[![CTO Legends Router](https://img.shields.io/badge/cto--legends-module%20spec%20%26%20handoff-ff0000?style=flat-square&labelColor=000000)](https://cto-legends.com/modules/cto-legends) **Live router spec:** [cto-legends.com/modules/cto-legends](https://cto-legends.com/modules/cto-legends) | **Free AI grader:** [cto-legends.com/grade](https://cto-legends.com/grade) | **Free tools:** [cto-legends.com/tools](https://cto-legends.com/tools)
+
 `cto-legends` is one small skill for your coding agent, with a local CLI behind it. You say the job in plain english. Your agent finds the right module in a curated stack of open-source tools, reads that one module's playbook, and shows you the plan before anything changes.
 
 **The human is the controller. The agents do the operating.**
